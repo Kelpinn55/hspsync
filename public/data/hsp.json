@@ -1,8 +1,8 @@
 {
  "meta": {
   "sumber": "https://dcktrp.jakarta.go.id/bangunjakarta/hsp",
-  "diambil_pada": "2026-11-23T07:32:34+07:00",
-  "jumlah_hsp": 1626,
+  "diambil_pada": "2026-11-30T08:42:33+07:00",
+  "jumlah_hsp": 1724,
   "jumlah_hsp_dengan_detail": 0
  },
  "items": [
@@ -804,6 +804,806 @@
    "satuan": "Unit",
    "kategori": "Mekanikal Elektrikal",
    "harga": 2081672.64,
+   "detail": []
+  },
+  {
+   "no": "101",
+   "uraian": "4.2.7.2 Pencabutan Gulma (Intensitas Gulma di Atas 20%) 1 m2 Rumput",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 4187.03,
+   "detail": []
+  },
+  {
+   "no": "102",
+   "uraian": "4.2.7.1 Pencabutan Gulma (Intensitas Gulma di Atas 50%) 1 m2 Rumput",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 6876.3,
+   "detail": []
+  },
+  {
+   "no": "103",
+   "uraian": "4.2.4.6 Pemangkasan 1 m2 Penutup Tanah dengan Gunting Pangkas",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 4144.91,
+   "detail": []
+  },
+  {
+   "no": "104",
+   "uraian": "4.2.4.4 Pemangkasan 1 Buah Palem Sedang/Besar, Termasuk Pengangkutan Keluar Area Tanam",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 44903.21,
+   "detail": []
+  },
+  {
+   "no": "105",
+   "uraian": "4.2.6.1 Pembersihan (Penyapuan) 1 m2 Area Tanam",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 139.76,
+   "detail": []
+  },
+  {
+   "no": "106",
+   "uraian": "4.2.4.5 Pemangkasan 1 m2 Semak dengan Gunting Pangkas",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 4448.95,
+   "detail": []
+  },
+  {
+   "no": "107",
+   "uraian": "4.2.4.3 Pemangkasan 1 Buah Pohon Besar (Dia. Tajuk > 10 m) Termasuk Pengangkutan Keluar Area Tanam",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 48207.55,
+   "detail": []
+  },
+  {
+   "no": "108",
+   "uraian": "4.2.4.2 Pemangkasan 1 Buah Pohon Sedang (Dia. Tajuk 5-10 m) Termasuk Pengangkutan Keluar Area Tanam",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 27077.95,
+   "detail": []
+  },
+  {
+   "no": "109",
+   "uraian": "4.2.4.1 Pemangkasan 1 Buah Pohon Kecil (Dia. Tajuk < 5 m, Tinggi 3-6m) Termasuk Pengangkutan Keluar Area Tanam",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 17646.43,
+   "detail": []
+  },
+  {
+   "no": "110",
+   "uraian": "5.1.1.12.83 Pemasangan 1 Unit Kabel Tray (Vertikal) 800 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1150316.6,
+   "detail": []
+  },
+  {
+   "no": "111",
+   "uraian": "5.1.1.12.68 Pemasangan 1 Unit Kabel Tray (Horizontal) 150 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1143732.64,
+   "detail": []
+  },
+  {
+   "no": "112",
+   "uraian": "4.2.1.2 Penyiraman 1 m2 Area Tanam untuk 1 hari (dengan Sprinkler) *Sistem Sprinkler Tersedia",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 2375.31,
+   "detail": []
+  },
+  {
+   "no": "113",
+   "uraian": "5.1.1.12.65 Pemasangan 1 Unit Kabel Tray (Horizontal) 150 x 100 mm TRU Hot Dip Galvanize",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1113545.14,
+   "detail": []
+  },
+  {
+   "no": "114",
+   "uraian": "4.2.1.1 Penyiraman 1m2 Area Tanam untuk 1 hari (dengan Selang Plastik 3/4 inch)",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 2411.81,
+   "detail": []
+  },
+  {
+   "no": "115",
+   "uraian": "4.1.12.3 Penyiraman untuk 1 Hari di Tanah Subur di Kelerengan Tanah 1:0.5 (45 - 63) per m2",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 2662.71,
+   "detail": []
+  },
+  {
+   "no": "116",
+   "uraian": "4.1.12.2 Penyiraman untuk 1 Hari di Tanah Subur di Kelerengan Tanah 1:2 (26.5- 45) per m2",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 2492.11,
+   "detail": []
+  },
+  {
+   "no": "117",
+   "uraian": "5.1.1.12.59 Pemasangan 1 Unit Kabel Tray (Horizontal) 200 x 100 mm TRU Hot Dip Galvanize",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1262326.39,
+   "detail": []
+  },
+  {
+   "no": "118",
+   "uraian": "4.1.12.1 Penyiraman untuk 1 Hari di Tanah Subur di Kelerengan Tanah 1:2 (13 - 26.5) per m2",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 2450.36,
+   "detail": []
+  },
+  {
+   "no": "119",
+   "uraian": "5.1.1.12.57 Pemasangan 1 Unit Kabel Tray (Horizontal) 300 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1580732.64,
+   "detail": []
+  },
+  {
+   "no": "120",
+   "uraian": "5.1.1.12.54 Pemasangan 1 Unit Kabel Tray (Horizontal) 300 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1551263.89,
+   "detail": []
+  },
+  {
+   "no": "121",
+   "uraian": "5.1.1.12.52 Pemasangan 1 Unit Kabel Tray (Horizontal) 400 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1871826.39,
+   "detail": []
+  },
+  {
+   "no": "122",
+   "uraian": "5.1.1.12.51 Pemasangan 1 Unit Kabel Tray (Horizontal) 400 x 100 mm TRC Powder Coating",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1333482.64,
+   "detail": []
+  },
+  {
+   "no": "123",
+   "uraian": "5.1.1.12.49 Pemasangan 1 Unit Kabel Tray (Horizontal) 400 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1842357.64,
+   "detail": []
+  },
+  {
+   "no": "124",
+   "uraian": "5.1.1.12.47 Pemasangan 1 Unit Kabel Tray (Horizontal) 500 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2164357.64,
+   "detail": []
+  },
+  {
+   "no": "125",
+   "uraian": "5.1.1.12.44 Pemasangan 1 Unit Kabel Tray (Horizontal) 500 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2133451.39,
+   "detail": []
+  },
+  {
+   "no": "126",
+   "uraian": "5.1.1.12.42 Pemasangan 1 Unit Kabel Tray (Horizontal) 600 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2453295.14,
+   "detail": []
+  },
+  {
+   "no": "127",
+   "uraian": "5.1.1.12.39 Pemasangan 1 Unit Kabel Tray (Horizontal) 600 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2425982.64,
+   "detail": []
+  },
+  {
+   "no": "128",
+   "uraian": "5.1.1.12.31 Pemasangan 1 Unit Kabel Tray (Horizontal) 800 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3137832.85,
+   "detail": []
+  },
+  {
+   "no": "129",
+   "uraian": "5.1.1.12.19 Pemasangan 1 Unit Kabel Tray (Horizontal) 1000 x 100 mm TRC Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3762426.6,
+   "detail": []
+  },
+  {
+   "no": "130",
+   "uraian": "5.1.1.12.16 Pemasangan 1 Unit Kabel Tray (Horizontal) 1000 x 100 mm TRU Hot Dip Galvanized",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3717864.1,
+   "detail": []
+  },
+  {
+   "no": "131",
+   "uraian": "9.3.2.16 Pemotongan 1 Buah Pipa HDPE, DN. 48\" (1200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 773890.42,
+   "detail": []
+  },
+  {
+   "no": "132",
+   "uraian": "9.3.2.15 Pemotongan 1 Buah Pipa HDPE, DN. 44\" (1100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 591954.17,
+   "detail": []
+  },
+  {
+   "no": "133",
+   "uraian": "9.3.2.14 Pemotongan 1 Buah Pipa HDPE, DN. 40\" (1000 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 537628.15,
+   "detail": []
+  },
+  {
+   "no": "134",
+   "uraian": "9.3.2.13 Pemotongan 1 Buah Pipa HDPE, DN. 36\" (900 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 441165.55,
+   "detail": []
+  },
+  {
+   "no": "135",
+   "uraian": "9.3.2.12 Pemotongan 1 Buah Pipa HDPE, DN. 32\" (800 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 287750.98,
+   "detail": []
+  },
+  {
+   "no": "136",
+   "uraian": "9.3.2.11 Pemotongan 1 Buah Pipa HDPE, DN. 24\" (600 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 159730.86,
+   "detail": []
+  },
+  {
+   "no": "137",
+   "uraian": "9.3.2.10 Pemotongan 1 Buah Pipa HDPE, DN. 20\" (500 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 133236.49,
+   "detail": []
+  },
+  {
+   "no": "138",
+   "uraian": "9.3.2.9 Pemotongan 1 Buah Pipa HDPE, DN. 18\" (450 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 108496.08,
+   "detail": []
+  },
+  {
+   "no": "139",
+   "uraian": "9.3.2.8 Pemotongan 1 Buah Pipa HDPE, DN. 16\" (400 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 85073.53,
+   "detail": []
+  },
+  {
+   "no": "140",
+   "uraian": "9.3.2.7 Pemotongan 1 Buah Pipa HDPE, DN. 12\" (300 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 43626.95,
+   "detail": []
+  },
+  {
+   "no": "141",
+   "uraian": "9.3.2.6 Pemotongan 1 Buah Pipa HDPE, DN. 10\" (250 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 32556.71,
+   "detail": []
+  },
+  {
+   "no": "142",
+   "uraian": "9.3.2.5 Pemotongan 1 Buah Pipa HDPE, DN. 8\" (200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 21603.7,
+   "detail": []
+  },
+  {
+   "no": "143",
+   "uraian": "9.3.2.4 Pemotongan 1 Buah Pipa HDPE, DN. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 8515.93,
+   "detail": []
+  },
+  {
+   "no": "144",
+   "uraian": "9.3.2.3 Pemotongan 1 Buah Pipa HDPE, DN. 5\" (125 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 5043.88,
+   "detail": []
+  },
+  {
+   "no": "145",
+   "uraian": "9.3.2.2 Pemotongan 1 Buah Pipa HDPE, DN. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 3553.5,
+   "detail": []
+  },
+  {
+   "no": "146",
+   "uraian": "9.3.2.1 Pemotongan 1 Buah Pipa HDPE, DN. 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1544.5,
+   "detail": []
+  },
+  {
+   "no": "147",
+   "uraian": "9.3.1.23 Pemasangan 1 m Pipa HDPE, DN. 3 (75 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 189651.89,
+   "detail": []
+  },
+  {
+   "no": "148",
+   "uraian": "9.3.1.22 Pemasangan 1 m Pipa HDPE, DN. 2\" (50 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 86652.35,
+   "detail": []
+  },
+  {
+   "no": "149",
+   "uraian": "9.3.1.21 Pemasangan 1 m Pipa HDPE, DN. 1-1/2\" (40 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 57566.6,
+   "detail": []
+  },
+  {
+   "no": "150",
+   "uraian": "9.3.1.20 Pemasangan 1 m Pipa HDPE, DN. 1-1/4\" (32 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 41466.6,
+   "detail": []
+  },
+  {
+   "no": "151",
+   "uraian": "9.3.1.19 Pemasangan 1 m Pipa HDPE, DN. 1\" (25 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 30656.6,
+   "detail": []
+  },
+  {
+   "no": "152",
+   "uraian": "9.3.1.18 Pemasangan 1 m Pipa HDPE, DN. 3/4\" (20 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 20950.61,
+   "detail": []
+  },
+  {
+   "no": "153",
+   "uraian": "9.3.1.17 Pemasangan 1 m Pipa HDPE, DN. 1/2\" (15 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 17040.61,
+   "detail": []
+  },
+  {
+   "no": "154",
+   "uraian": "9.3.1.14 Pemasangan 1 m Pipa HDPE, DN. 40\" (1000 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 13245283.73,
+   "detail": []
+  },
+  {
+   "no": "155",
+   "uraian": "9.3.1.13 Pemasangan 1 m Pipa HDPE, DN. 36\" (900 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 10710689.6,
+   "detail": []
+  },
+  {
+   "no": "156",
+   "uraian": "9.3.1.12 Pemasangan 1 m Pipa HDPE, DN. 32\" (800 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 8236433.84,
+   "detail": []
+  },
+  {
+   "no": "157",
+   "uraian": "9.3.1.11 Pemasangan 1 m Pipa HDPE, DN. 24\" (600 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 7356447.59,
+   "detail": []
+  },
+  {
+   "no": "158",
+   "uraian": "9.3.1.10 Pemasangan 1 m Pipa HDPE, DN. 20\" (500 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 5571656.67,
+   "detail": []
+  },
+  {
+   "no": "159",
+   "uraian": "9.3.1.9 Pemasangan 1 m Pipa HDPE, DN. 18\" (450 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 4524004.22,
+   "detail": []
+  },
+  {
+   "no": "160",
+   "uraian": "9.3.1.8 Pemasangan 1 m Pipa HDPE, DN. 16\" (400 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 3574015.72,
+   "detail": []
+  },
+  {
+   "no": "161",
+   "uraian": "9.3.1.7 Pemasangan 1 m Pipa HDPE, DN. 12\" (300 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 2209273.96,
+   "detail": []
+  },
+  {
+   "no": "162",
+   "uraian": "9.3.1.6 Pemasangan 1 m Pipa HDPE, DN.10\" (250 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1400979.59,
+   "detail": []
+  },
+  {
+   "no": "163",
+   "uraian": "9.3.1.5 Pemasangan 1 m Pipa HDPE, DN. 8\" (200 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 903887.61,
+   "detail": []
+  },
+  {
+   "no": "164",
+   "uraian": "9.3.1.4 Pemasangan 1 m Pipa HDPE, DN. 6\" (150 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 578367.86,
+   "detail": []
+  },
+  {
+   "no": "165",
+   "uraian": "9.3.1.3 Pemasangan 1 m Pipa HDPE, DN. 5\" (125 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 359974.69,
+   "detail": []
+  },
+  {
+   "no": "166",
+   "uraian": "9.3.1.2 Pemasangan 1 m Pipa HDPE, DN. 4\" (100 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 281532.26,
+   "detail": []
+  },
+  {
+   "no": "167",
+   "uraian": "9.3.1.1 Pemasangan 1 m Pipa HDPE, DN. 2-1/2\" (65 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 141104.85,
+   "detail": []
+  },
+  {
+   "no": "168",
+   "uraian": "9.2.2.16 Pemotongan 1 Buah Pipa Galvanis, DN. 48\" (1200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1099913.61,
+   "detail": []
+  },
+  {
+   "no": "169",
+   "uraian": "9.2.2.15 Pemotongan 1 Buah Pipa Galvanis, DN. 44\" (1100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 993563.4,
+   "detail": []
+  },
+  {
+   "no": "170",
+   "uraian": "9.2.2.14 Pemotongan 1 Buah Pipa Galvanis, DN. 40\" (1000 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 900521.85,
+   "detail": []
+  },
+  {
+   "no": "171",
+   "uraian": "9.2.2.13 Pemotongan 1 Buah Pipa Galvanis, DN. 36\" (900 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 802796.63,
+   "detail": []
+  },
+  {
+   "no": "172",
+   "uraian": "9.2.2.12 Pemotongan 1 Buah Pipa Galvanis, DN. 32\" (800 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 700332.5,
+   "detail": []
+  },
+  {
+   "no": "173",
+   "uraian": "9.2.2.11 Pemotongan 1 Buah Pipa Galvanis, DN. 24\" (600 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 519461.67,
+   "detail": []
+  },
+  {
+   "no": "174",
+   "uraian": "9.2.2.10 Pemotongan 1 Buah Pipa Galvanis, DN. 20\" (500 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 416798.89,
+   "detail": []
+  },
+  {
+   "no": "175",
+   "uraian": "9.2.2.9 Pemotongan 1 Buah Pipa Galvanis, DN. 18\" (450 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 374441.56,
+   "detail": []
+  },
+  {
+   "no": "176",
+   "uraian": "9.2.2.8 Pemotongan 1 Buah Pipa Galvanis, DN. 16\" (400 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 324857.24,
+   "detail": []
+  },
+  {
+   "no": "177",
+   "uraian": "5.1.1.9.2 Pemasangan 1 m Kabel ITC 20 x 2 x 0,6",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 93173.36,
+   "detail": []
+  },
+  {
+   "no": "178",
+   "uraian": "9.2.2.7 Pemotongan 1 Buah Pipa Galvanis, DN. 12\" (300 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 220378.38,
+   "detail": []
+  },
+  {
+   "no": "179",
+   "uraian": "9.2.2.6 Pemotongan 1 Buah Pipa Galvanis, DN.10\" (250 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 206617.14,
+   "detail": []
+  },
+  {
+   "no": "180",
+   "uraian": "9.2.2.5 Pemotongan 1 Buah Pipa Galvanis, DN. 8\" (200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 148195.42,
+   "detail": []
+  },
+  {
+   "no": "181",
+   "uraian": "9.2.2.4 Pemotongan 1 Buah Pipa Galvanis, DN. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 57621.36,
+   "detail": []
+  },
+  {
+   "no": "182",
+   "uraian": "9.2.2.3 Pemotongan 1 Buah Pipa Galvanis, DN. 5\" (125 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 40277.67,
+   "detail": []
+  },
+  {
+   "no": "183",
+   "uraian": "9.2.2.2 Pemotongan 1 Buah Pipa Galvanis, DN. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 25706.41,
+   "detail": []
+  },
+  {
+   "no": "184",
+   "uraian": "9.2.2.1 Pemotongan 1 Buah Pipa Galvanis, DN. 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 8971.31,
+   "detail": []
+  },
+  {
+   "no": "185",
+   "uraian": "9.2.1.22 Pemasangan 1 m Pipa Galvanis, DN. 2\" (50 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 266477.94,
+   "detail": []
+  },
+  {
+   "no": "186",
+   "uraian": "9.2.1.21 Pemasangan 1 m Pipa Galvanis, DN. 1-1/2\" (40 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 224618.26,
+   "detail": []
+  },
+  {
+   "no": "187",
+   "uraian": "9.2.1.20 Pemasangan 1 m Pipa Galvanis, DN. 1-1/4\" (32 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 191728.26,
+   "detail": []
+  },
+  {
+   "no": "188",
+   "uraian": "9.2.1.19 Pemasangan 1 m Pipa Galvanis, DN. 1\" (25 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 175628.26,
+   "detail": []
+  },
+  {
+   "no": "189",
+   "uraian": "9.2.1.18 Pemasangan 1 m Pipa Galvanis, DN. 3/4\" (20 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 137463.65,
+   "detail": []
+  },
+  {
+   "no": "190",
+   "uraian": "9.2.1.17 Pemasangan 1 m Pipa Galvanis, DN. 1/2\" (15 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 122743.65,
+   "detail": []
+  },
+  {
+   "no": "191",
+   "uraian": "9.2.1.5 Pemasangan 1 m Pipa Galvanis, DN. 8\" (200 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1305115.39,
+   "detail": []
+  },
+  {
+   "no": "192",
+   "uraian": "9.2.1.4 Pemasangan 1 m Pipa Galvanis, DN. 6\" (150 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 763819.88,
+   "detail": []
+  },
+  {
+   "no": "193",
+   "uraian": "9.2.1.3 Pemasangan 1 m Pipa Galvanis, DN. 5\" (125 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 653589.62,
+   "detail": []
+  },
+  {
+   "no": "194",
+   "uraian": "9.2.1.2 Pemasangan 1 m Pipa Galvanis, DN. 4\" (100 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 459605.04,
+   "detail": []
+  },
+  {
+   "no": "195",
+   "uraian": "9.2.1.1 Pemasangan 1 m Pipa Galvanis, DN. 2-1/2\" (65 mm)",
+   "satuan": "M",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 334876.49,
+   "detail": []
+  },
+  {
+   "no": "196",
+   "uraian": "9.1.2.16 Pemotongan 1 Buah Pipa PVC, DN. 48\" (1200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 712800.74,
+   "detail": []
+  },
+  {
+   "no": "197",
+   "uraian": "9.1.2.15 Pemotongan 1 Buah Pipa PVC, DN. 44\" (1100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 647437.66,
+   "detail": []
+  },
+  {
+   "no": "198",
+   "uraian": "9.1.2.14 Pemotongan 1 Buah Pipa PVC, DN. 40\" (1000 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 582247.07,
+   "detail": []
+  },
+  {
+   "no": "199",
+   "uraian": "9.1.2.13 Pemotongan 1 Buah Pipa PVC, DN. 36\" (900 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 516565.17,
+   "detail": []
+  },
+  {
+   "no": "200",
+   "uraian": "9.1.2.12 Pemotongan 1 Buah Pipa PVC, DN. 32\" (800 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 493032.24,
    "detail": []
   },
   {
@@ -2911,22 +3711,6 @@
    "detail": []
   },
   {
-   "no": "465",
-   "uraian": "9.2.1.2 Pemasangan 1 m Pipa Galvanis, DN. 4\" (100 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 517220.04,
-   "detail": []
-  },
-  {
-   "no": "466",
-   "uraian": "9.2.1.1 Pemasangan 1 m Pipa Galvanis, DN. 2-1/2\" (65 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 334876.48,
-   "detail": []
-  },
-  {
    "no": "467",
    "uraian": "6.5.6.11 Pemasangan 1 buah foot valve, DN 6\" (150 mm)",
    "satuan": "Buah",
@@ -3196,806 +3980,6 @@
    "satuan": "M",
    "kategori": "Mekanikal Elektrikal",
    "harga": 1040490.54,
-   "detail": []
-  },
-  {
-   "no": "501",
-   "uraian": "5.4.3.5 Pemasangan 1 Unit Power Amplifier 120 Watt",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 3385349.74,
-   "detail": []
-  },
-  {
-   "no": "502",
-   "uraian": "D.5.1.5.1 Pemasangan 1 Unit Saklar Hotel",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 100483.55,
-   "detail": []
-  },
-  {
-   "no": "503",
-   "uraian": "5.3.1.15 Pemasangan 1 Unit Lampu TLED 1 x 24 Watt 2.100 Lumen (Balk) c/w Nicad Battery",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 421878.68,
-   "detail": []
-  },
-  {
-   "no": "504",
-   "uraian": "A.1.03.2c.2 1 m2 Bekisting lantai pakai Floordeck baja berprofil tipe pelat (Bm 0,8 m)",
-   "satuan": "M2",
-   "kategori": "Struktur",
-   "harga": 344187.07,
-   "detail": []
-  },
-  {
-   "no": "505",
-   "uraian": "B.00162 1 M2 Pekerjaan Pembuatan Steger/ Perancah Dari Bambu",
-   "satuan": "M2",
-   "kategori": "Persiapan Lapangan / Site work",
-   "harga": 915316.05,
-   "detail": []
-  },
-  {
-   "no": "506",
-   "uraian": "B.00161 Pembuatan 1 Unit Toilet Pekerja",
-   "satuan": "Unit",
-   "kategori": "Persiapan Lapangan / Site work",
-   "harga": 7359611.01,
-   "detail": []
-  },
-  {
-   "no": "507",
-   "uraian": "B.00126 1 Unit Pintu Double Frameless Kaca Tempered ukuran 130 cm x210 cm",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 14590148.9,
-   "detail": []
-  },
-  {
-   "no": "508",
-   "uraian": "B.00127 1 Unit Pintu Double Frameless Kaca Tempered ukuran 130x240cm",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 15345871.4,
-   "detail": []
-  },
-  {
-   "no": "509",
-   "uraian": "B.00160 1 Buah Pintu Panel Kayu uk. 70 cm x 210 cm Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 8875353.74,
-   "detail": []
-  },
-  {
-   "no": "510",
-   "uraian": "B.00159 1 Buah Pintu Kaca uk. 80 cm x 210 cm Rangka dan Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 5789831.57,
-   "detail": []
-  },
-  {
-   "no": "511",
-   "uraian": "B.00158 1 Buah Jendela Kaca uk. 80 cm x 180 cm Rangka dan Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 2791446.96,
-   "detail": []
-  },
-  {
-   "no": "512",
-   "uraian": "B.00157 1 Buah Jendela Kaca uk. 60 cm x 80 cm Rangka dan Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 1588434.87,
-   "detail": []
-  },
-  {
-   "no": "513",
-   "uraian": "B.00156 1 Buah Jendela Kaca uk. 30 cm x 60 cm Rangka dan Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 1221761.74,
-   "detail": []
-  },
-  {
-   "no": "514",
-   "uraian": "B.00155 1 Buah Jendela Kaca uk. 40 cm x 60 cm Rangka dan Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 1295096.36,
-   "detail": []
-  },
-  {
-   "no": "515",
-   "uraian": "B.00154 1 Buah Pintu Double Panel Kayu uk. 160 cm x 210 cm Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 17464022.54,
-   "detail": []
-  },
-  {
-   "no": "516",
-   "uraian": "B.00153 1 Buah Pintu Panel Kayu Uk. 80 cm x 210 cm Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 9507796.43,
-   "detail": []
-  },
-  {
-   "no": "517",
-   "uraian": "B.00152 1 Unit Pintu Besi uk. 60 cm x 130cm",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 3401801.28,
-   "detail": []
-  },
-  {
-   "no": "518",
-   "uraian": "B.00147 1 Buah Jendela Kaca uk. 80 cm x 120 cm Rangka dan Kusen Alumunium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 2115795.82,
-   "detail": []
-  },
-  {
-   "no": "519",
-   "uraian": "B.00151 1 Buah Jendela Kaca uk. 100 cm x 150 cm Rangka dan Kusen Alumunium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 3213492.98,
-   "detail": []
-  },
-  {
-   "no": "520",
-   "uraian": "B.00150 1 Buah Jendela Kaca uk. 50 cm x 80 cm Rangka dan Kusen Alumunium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 1500541.38,
-   "detail": []
-  },
-  {
-   "no": "521",
-   "uraian": "B.00149 1 Buah Jendela Kaca uk. 40 cm x 40 cm Rangka dan Kusen Alumunium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 1177544.82,
-   "detail": []
-  },
-  {
-   "no": "522",
-   "uraian": "B.00148 1 Buah Jendela Kaca uk. 90 cm x 120 cm Rangka dan Kusen Alumunium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 2232807.03,
-   "detail": []
-  },
-  {
-   "no": "523",
-   "uraian": "B.00146 1 Buah Pintu Single Wood Engineering uk. 80 cm x 210 cm Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 8376237.78,
-   "detail": []
-  },
-  {
-   "no": "524",
-   "uraian": "B.00144 1 Buah Pintu Single Wood Engineering uk. 90 cm x 210cm Rangka Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 8867235.63,
-   "detail": []
-  },
-  {
-   "no": "525",
-   "uraian": "B.00143 1 Buah Pintu Double Wood Engineering uk. 130x210cm Kusen Aluminium",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 13727911.69,
-   "detail": []
-  },
-  {
-   "no": "526",
-   "uraian": "B.00142 1 Unit Pintu Difable Wood Engineering uk. 100 cm x 210cm Kusen Aluminium",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 7639270.99,
-   "detail": []
-  },
-  {
-   "no": "527",
-   "uraian": "B.00141 1 Unit Pintu Lipat (Folding Door) PVC uk. 600 cm x 300cm",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 13889494.66,
-   "detail": []
-  },
-  {
-   "no": "528",
-   "uraian": "B.00140 1 Unit Pintu Lipat (Folding Door) PVC uk. 760x300cm",
-   "satuan": "Unit",
-   "kategori": "Arsitektur",
-   "harga": 17346605.0,
-   "detail": []
-  },
-  {
-   "no": "529",
-   "uraian": "B.00139 Biaya NIDI SLO PLN 197000 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 8315500.0,
-   "detail": []
-  },
-  {
-   "no": "530",
-   "uraian": "B.00138 Biaya NIDI SLO PLN 147000 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 6205500.0,
-   "detail": []
-  },
-  {
-   "no": "531",
-   "uraian": "B.00137 Biaya NIDI SLO PLN 11000 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 864500.0,
-   "detail": []
-  },
-  {
-   "no": "532",
-   "uraian": "B.00136 Biaya NIDI SLO PLN 5500 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 552500.0,
-   "detail": []
-  },
-  {
-   "no": "533",
-   "uraian": "B.00132 Biaya NIDI SLO PLN 3500 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 377500.0,
-   "detail": []
-  },
-  {
-   "no": "534",
-   "uraian": "B.00131 Biaya NIDI SLO PLN 2200 Va",
-   "satuan": "Ls",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 385000.0,
-   "detail": []
-  },
-  {
-   "no": "535",
-   "uraian": "4.1.3.2.6 Penanaman 1 Buah Palem Kecil, Sikas Halus/Mawar Jambe (Cycas Revoluta), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 132710478.4,
-   "detail": []
-  },
-  {
-   "no": "536",
-   "uraian": "4.1.3.5.1 Penanaman 1 Buah Palem Besar, Palem Ekor Tupai (Wodyetia Bifurcata), Diameter 20-25 cm, Tinggi Diatas 5 meter, Polybag 200 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 2559333.05,
-   "detail": []
-  },
-  {
-   "no": "537",
-   "uraian": "4.1.3.4.1 Penanaman 1 Buah Palem Besar, Palem Ekor Tupai (Wodyetia Bifurcata), Diameter 15 -20 cm, Tinggi 4 5 meter, Polybag 150L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 1239491.85,
-   "detail": []
-  },
-  {
-   "no": "538",
-   "uraian": "4.1.3.2.7 Penanaman 1 Buah Palem Kecil, Palem Phoenix (Phoenix Roebelenii), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 585422.45,
-   "detail": []
-  },
-  {
-   "no": "539",
-   "uraian": "4.1.3.1.7 Penanaman 1 Buah Palem Kecil, Palem Phoenix (Phoenix Roebelenii), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 436353.7,
-   "detail": []
-  },
-  {
-   "no": "540",
-   "uraian": "4.1.3.2.5 Penanaman 1 Buah Palem Kecil, Palem Waregu (Rhapis Excelsa), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 253902.75,
-   "detail": []
-  },
-  {
-   "no": "541",
-   "uraian": "4.1.3.1.5 Penanaman 1 Buah Palem Kecil, Palem Waregu (Rhapis Excelsa), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 156455.2,
-   "detail": []
-  },
-  {
-   "no": "542",
-   "uraian": "4.1.3.2.4 Penanaman 1 Buah Palem Kecil, Palem Merah/ Pinang Merah (Cyrtostachys Renda), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 333054.95,
-   "detail": []
-  },
-  {
-   "no": "543",
-   "uraian": "4.1.3.1.4 Penanaman 1 Buah Palem Kecil, Palem Merah/ Pinang Merah (Cyrtostachys Renda), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 248225.2,
-   "detail": []
-  },
-  {
-   "no": "544",
-   "uraian": "4.1.3.2.3 Penanaman 1 Buah Palem Kecil, Palem Kuning (Dypsis Lutescens), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 293937.7,
-   "detail": []
-  },
-  {
-   "no": "545",
-   "uraian": "4.1.3.1.3 Penanaman 1 Buah Palem Kecil, Palem Kuning (Dypsis Lutescens), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 190868.95,
-   "detail": []
-  },
-  {
-   "no": "546",
-   "uraian": "4.1.3.2.2 Penanaman 1 Buah Palem Kecil, Palem Komodoria/ Komodor/Chamadorea (Chamaedorea Elegans), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 294052.7,
-   "detail": []
-  },
-  {
-   "no": "547",
-   "uraian": "4.1.3.1.2 Penanaman 1 Buah Palem Kecil, Palem Komodoria/ Komodor/Chamadorea (Chamaedorea Elegans), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 196604.0,
-   "detail": []
-  },
-  {
-   "no": "548",
-   "uraian": "4.1.3.2.1 Penanaman 1 Buah Palem Kecil, Palem Jepang (Ptychosperma Macarthurii), Diameter 5-7 cm, Tinggi 1,2 1,5 meter, Polybag 75 L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 483327.75,
-   "detail": []
-  },
-  {
-   "no": "549",
-   "uraian": "4.1.3.1.1 Penanaman 1 Buah Palem Kecil, Palem Jepang (Ptychosperma Macarthurii), Diameter s.d. 5 cm, Tinggi 1-1,2 meter, Polybag 50L",
-   "satuan": "Buah",
-   "kategori": "Site Development",
-   "harga": 271167.7,
-   "detail": []
-  },
-  {
-   "no": "550",
-   "uraian": "4.1.4.2.1 Penanaman 1 m2 Semak, Agave/Lidah Naga (Agave Americana), 5 Buah/m2, Polybag 11 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 466038.65,
-   "detail": []
-  },
-  {
-   "no": "551",
-   "uraian": "4.1.4.1.14 Penanaman 1 m2 Semak, Walisongo/Umbrella Tree (Schefflera Arboricola), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 229347.95,
-   "detail": []
-  },
-  {
-   "no": "552",
-   "uraian": "4.1.4.1.13 Penanaman 1 m2 Semak, Tabernae/Mondokaki (Tabernaemontana Divaricata ), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 283254.2,
-   "detail": []
-  },
-  {
-   "no": "553",
-   "uraian": "4.1.4.1.12 Penanaman 1 m2 Semak, Sansevieria/Lidah Mertua (Sansevieria Trifasciata), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 202035.45,
-   "detail": []
-  },
-  {
-   "no": "554",
-   "uraian": "4.1.4.1.11 Penanaman 1 m2 Semak, Pretty Pink (Breynia Disticha), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 161066.7,
-   "detail": []
-  },
-  {
-   "no": "555",
-   "uraian": "4.1.4.1.10 Penanaman 1 m2 Semak, Pandan Kuning (Pandanus Pygmaeus), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 133754.2,
-   "detail": []
-  },
-  {
-   "no": "556",
-   "uraian": "4.1.4.1.9 Penanaman 1 m2 Semak, Melati Putih (Jasminum Sambac), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 215691.7,
-   "detail": []
-  },
-  {
-   "no": "557",
-   "uraian": "4.1.4.1.8 Penanaman 1 m2 Semak, Kemuning (Murraya Paniculata), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 256660.45,
-   "detail": []
-  },
-  {
-   "no": "558",
-   "uraian": "4.1.4.1.7 Penanaman 1 m2 Semak, Kacapiring Wangi/Gardenia (Gardenia Jasminoides), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 297629.2,
-   "detail": []
-  },
-  {
-   "no": "559",
-   "uraian": "2.7.4 Pemasangan 1 m2 Finishing Siar Pasangan Batu Kali, Campuran 1SP : 2PP",
-   "satuan": "M2",
-   "kategori": "Struktur",
-   "harga": 147112.98,
-   "detail": []
-  },
-  {
-   "no": "560",
-   "uraian": "2.7.3 Pemasangan 1 m2 Lapisan Ijuk Tebal 10 cm",
-   "satuan": "M2",
-   "kategori": "Struktur",
-   "harga": 75368.52,
-   "detail": []
-  },
-  {
-   "no": "561",
-   "uraian": "2.7.2 Pemasangan 1 m' Pipa Suling-Suling menggunakan Pipa PVC ø 2” (untuk Bangunan Gedung)",
-   "satuan": "M",
-   "kategori": "Struktur",
-   "harga": 57376.36,
-   "detail": []
-  },
-  {
-   "no": "562",
-   "uraian": "4.1.4.1.6 Penanaman 1 m2 Semak, Hujan Mas (Galphimia Glauca), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 297629.2,
-   "detail": []
-  },
-  {
-   "no": "563",
-   "uraian": "2.7.1 Pemasangan 1 m' Pipa Suling-Suling menggunakan Pipa PVC diameter 1\" (untuk Bangunan Gedung)",
-   "satuan": "M",
-   "kategori": "Struktur",
-   "harga": 34714.35,
-   "detail": []
-  },
-  {
-   "no": "564",
-   "uraian": "4.1.4.1.5 Penanaman 1 m2 Semak, Cendrawasih (Phyllanthus Myrtifolius), 36 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 229347.95,
-   "detail": []
-  },
-  {
-   "no": "565",
-   "uraian": "2.5.1 Pemasangan 1 kg kabel prategang (prestressed) strands",
-   "satuan": "Kg",
-   "kategori": "Struktur",
-   "harga": 185797.45,
-   "detail": []
-  },
-  {
-   "no": "566",
-   "uraian": "4.1.4.1.4 Penanaman 1 m2 Semak, Calathea (Calathea Sp.), 16 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 297629.2,
-   "detail": []
-  },
-  {
-   "no": "567",
-   "uraian": "4.1.4.1.3 Penanaman 1 m2 Semak, Bunga Iris (Neomarica Longifolia), 36 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 92785.45,
-   "detail": []
-  },
-  {
-   "no": "568",
-   "uraian": "4.1.4.1.2 Penanaman 1 m2 Semak, Bakung Lele (Hymenocalis Speciosa), 36 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 161066.7,
-   "detail": []
-  },
-  {
-   "no": "569",
-   "uraian": "4.1.4.1.1 Penanaman 1 m2 Semak, Alamanda/Bunga Terompet Emas (Allamanda Cathartica), 25 Buah/m2, Polybag 5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 434191.7,
-   "detail": []
-  },
-  {
-   "no": "570",
-   "uraian": "4.1.5.5 Penanaman 1 m2 Penutup Tanah, Kucai Mini (Ophiopogon Japonicus), 50 Buah/ m2, Polybag 0.5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 94892.25,
-   "detail": []
-  },
-  {
-   "no": "571",
-   "uraian": "4.1.5.4 Penanaman 1 m2 Penutup Tanah, Lantana (Lantana Camara), 50 Buah/ m2, Polybag 0.5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 291641.15,
-   "detail": []
-  },
-  {
-   "no": "572",
-   "uraian": "4.1.5.3 Penanaman 1 m2 Penutup Tanah, Sutra Bombay (Portulaca Sp.), 50 Buah/ m2, Polybag 0.5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 138691.15,
-   "detail": []
-  },
-  {
-   "no": "573",
-   "uraian": "4.1.5.2 Penanaman 1 m2 Penutup Tanah, Widelia (Wedelia Trilobata), 50 Buah/ m2, Polybag 0.5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 182391.15,
-   "detail": []
-  },
-  {
-   "no": "574",
-   "uraian": "4.1.5.1 Penanaman 1 m2 Penutup Tanah, Kacang Hias (Arachis Pintoi), 50 Buah/ m2, Polybag 0.5 L",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 90391.15,
-   "detail": []
-  },
-  {
-   "no": "575",
-   "uraian": "4.1.6.4 Penanaman 1 m2 Rumput, Rumput Embun (Bothriochloa Pertusa)",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 77330.47,
-   "detail": []
-  },
-  {
-   "no": "576",
-   "uraian": "4.1.6.3 Penanaman 1 m2 Rumput, Rumput Peking (Agrostis Stolonifera)",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 89894.95,
-   "detail": []
-  },
-  {
-   "no": "577",
-   "uraian": "8.1.2.27 1 m' Saluran U-Ditch 200x200x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 6783960.66,
-   "detail": []
-  },
-  {
-   "no": "578",
-   "uraian": "8.1.2.26 1 m' Saluran U-Ditch 180x200x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 6212702.4,
-   "detail": []
-  },
-  {
-   "no": "579",
-   "uraian": "8.1.2.25 1 m' Saluran U-Ditch 180x180x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 5864040.08,
-   "detail": []
-  },
-  {
-   "no": "580",
-   "uraian": "8.1.2.24 1 m' Saluran U-Ditch 160x180x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 5219271.91,
-   "detail": []
-  },
-  {
-   "no": "581",
-   "uraian": "8.1.2.23 1 m' Saluran U-Ditch 160x160x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 4916257.26,
-   "detail": []
-  },
-  {
-   "no": "582",
-   "uraian": "8.1.2.22 1 m' Saluran U-Ditch 150x170x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 4435499.29,
-   "detail": []
-  },
-  {
-   "no": "583",
-   "uraian": "8.1.2.21 1 m' Saluran U-Ditch 150x150x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 4243138.7,
-   "detail": []
-  },
-  {
-   "no": "584",
-   "uraian": "8.1.2.20 1 m' Saluran U-Ditch 150x100x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 3522387.24,
-   "detail": []
-  },
-  {
-   "no": "585",
-   "uraian": "8.1.2.19 1 m' Saluran U-Ditch 140x140x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 3922658.84,
-   "detail": []
-  },
-  {
-   "no": "586",
-   "uraian": "8.1.2.18 1 m' Saluran U-Ditch 120x140x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 3102587.94,
-   "detail": []
-  },
-  {
-   "no": "587",
-   "uraian": "8.1.2.17 1 m' Saluran U-Ditch 120x120x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 2792491.24,
-   "detail": []
-  },
-  {
-   "no": "588",
-   "uraian": "8.1.2.16 1 m' Saluran U-Ditch 100x120x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 2225276.07,
-   "detail": []
-  },
-  {
-   "no": "589",
-   "uraian": "8.1.2.15 1 m' Saluran U-Ditch 100x100x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 1935034.06,
-   "detail": []
-  },
-  {
-   "no": "590",
-   "uraian": "8.1.2.14 1 m' Saluran U-Ditch 80x100x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 1390018.4,
-   "detail": []
-  },
-  {
-   "no": "591",
-   "uraian": "8.1.2.13 1 m' Saluran U-Ditch 80x80x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 1227399.17,
-   "detail": []
-  },
-  {
-   "no": "592",
-   "uraian": "8.1.2.12 1 m' Saluran U-Ditch 80x60x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 1071317.92,
-   "detail": []
-  },
-  {
-   "no": "593",
-   "uraian": "8.1.2.11 1 m' Saluran U-Ditch 60x80x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 1011793.7,
-   "detail": []
-  },
-  {
-   "no": "594",
-   "uraian": "8.1.2.10 1 m' Saluran U-Ditch 60x70x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 917269.08,
-   "detail": []
-  },
-  {
-   "no": "595",
-   "uraian": "8.1.2.9 1 m' Saluran U-Ditch 60x60x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 864432.4,
-   "detail": []
-  },
-  {
-   "no": "596",
-   "uraian": "8.1.2.8 1 m' Saluran U-Ditch 50x70x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 797705.01,
-   "detail": []
-  },
-  {
-   "no": "597",
-   "uraian": "8.1.2.7 1 m' Saluran U-Ditch 50x60x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 746580.49,
-   "detail": []
-  },
-  {
-   "no": "598",
-   "uraian": "8.1.2.6 1 m' Saluran U-Ditch 50x50x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 703944.28,
-   "detail": []
-  },
-  {
-   "no": "599",
-   "uraian": "8.1.2.5 1 m' Saluran U-Ditch 40x60x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 666745.99,
-   "detail": []
-  },
-  {
-   "no": "600",
-   "uraian": "8.1.2.4 1 m' Saluran U-Ditch 40x50x120 cm dengan lantai kerja f'c 7,5 MPa",
-   "satuan": "M",
-   "kategori": "Site Development",
-   "harga": 620327.63,
    "detail": []
   },
   {
@@ -4799,6 +4783,806 @@
    "detail": []
   },
   {
+   "no": "701",
+   "uraian": "2.4.5.6 Upah 1 titik Pekerjaan Grout pada Joint Beton Pracetak",
+   "satuan": "Titik",
+   "kategori": "Struktur",
+   "harga": 132030.61,
+   "detail": []
+  },
+  {
+   "no": "702",
+   "uraian": "2.4.5.5 Ereksi 1 buah komponen untuk kolom pracetak",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 929281.85,
+   "detail": []
+  },
+  {
+   "no": "703",
+   "uraian": "2.4.5.4 Ereksi 1 buah komponen untuk balok pracetak",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 661977.88,
+   "detail": []
+  },
+  {
+   "no": "704",
+   "uraian": "2.4.5.3 Ereksi 1 buah komponen untuk pelat pracetak",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 722745.99,
+   "detail": []
+  },
+  {
+   "no": "705",
+   "uraian": "2.4.5.2 Pemasangan 1 buah Komponen Balok Pracetak Beserta Indeks Kenaikan Lantai Ereksi Balok Hingga 24 Lantai",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 712577.88,
+   "detail": []
+  },
+  {
+   "no": "706",
+   "uraian": "2.4.5.1 Pemasangan 1 buah Komponen untuk Pelat Beton Pracetak Beserta Indeks Kenaikan Lantai Ereksi Pelat Hingga 24 Lantai",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 722745.99,
+   "detail": []
+  },
+  {
+   "no": "707",
+   "uraian": "2.4.4.3 Pemindahan 1 buah Komponen untuk Kolom Pracetak ( +/- 20 m)",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 175875.49,
+   "detail": []
+  },
+  {
+   "no": "708",
+   "uraian": "2.4.4.2 Pemindahan 1 buah Komponen untuk Balok Pracetak ( +/- 20 m)",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 175875.49,
+   "detail": []
+  },
+  {
+   "no": "709",
+   "uraian": "2.4.4.1 Pemindahan 1 buah Komponen untuk Pelat Pracetak ( +/-20 m)",
+   "satuan": "Buah",
+   "kategori": "Struktur",
+   "harga": 175875.49,
+   "detail": []
+  },
+  {
+   "no": "710",
+   "uraian": "2.4.1.4 Pemasangan 1 titik Bekisting Joint Pracetak",
+   "satuan": "Titik",
+   "kategori": "Struktur",
+   "harga": 184657.52,
+   "detail": []
+  },
+  {
+   "no": "711",
+   "uraian": "2.4.1.3 Pembuatan 1 m2 Bekisting untuk Kolom Beton Pracetak (10-12 kali pakai)",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 75826.27,
+   "detail": []
+  },
+  {
+   "no": "712",
+   "uraian": "2.4.1.2 Pembuatan 1 m2 Bekisting untuk Balok Beton Pracetak (10-12 kali pakai)",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 79874.27,
+   "detail": []
+  },
+  {
+   "no": "713",
+   "uraian": "2.4.1.1 Pembuatan 1 m2 Bekisting untuk Pelat Beton Pracetak Komponen Modular Bangunan Gedung (5 kali pakai)",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 354135.68,
+   "detail": []
+  },
+  {
+   "no": "714",
+   "uraian": "6.5.10.1 Pemasangan 1 buah Pressure Gauge 16 K + Gate valve, DN 1/2\" (15 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1395005.3,
+   "detail": []
+  },
+  {
+   "no": "715",
+   "uraian": "2.2.1.11.2 1 kg Pekerjaan Grouting secara injeksi pada bangunan gedung",
+   "satuan": "Kg",
+   "kategori": "Struktur",
+   "harga": 564463.3,
+   "detail": []
+  },
+  {
+   "no": "716",
+   "uraian": "1.1.4.6 Patok Tetap Utama (PTU) (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.1.2.1.e.4 (a))",
+   "satuan": "Buah",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 670900.21,
+   "detail": []
+  },
+  {
+   "no": "717",
+   "uraian": "1.1.4.5 Patok Tetap Bantu (PTB) (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.1.2.1.e.3 (a))",
+   "satuan": "Buah",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 366845.02,
+   "detail": []
+  },
+  {
+   "no": "718",
+   "uraian": "D.4.1.4.1.7 Penanaman 1 m2 Semak, Ros Jepun/Mossrose (Portulacaceae), 25 Buah/m2, Polybag 5 L",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 49201.6,
+   "detail": []
+  },
+  {
+   "no": "719",
+   "uraian": "D.5.3.1.28 Pemasangan 1 Buah Lampu Wall Mounted Outdoor Led 5 Watt",
+   "satuan": "Buah",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 375489.95,
+   "detail": []
+  },
+  {
+   "no": "720",
+   "uraian": "4.1.4.2.21 Penanaman 1 m2 Semak, Puring (Codiaeum Variegatum), 16 Buah/m2, Polybag 11 L",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 908186.05,
+   "detail": []
+  },
+  {
+   "no": "721",
+   "uraian": "4.1.4.3.17 Penanaman 1 m2 Semak, Puring (Codiaeum Variegatum), 12 Buah/ m2, Polybag 20 L",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 527099.05,
+   "detail": []
+  },
+  {
+   "no": "722",
+   "uraian": "4.1.3.1.6 Penanaman 1 Buah Palem Kecil, Sikas Halus/Mawar Jambe (Cycas Revoluta), Diameter s.d 5 cm, Tinggi 1-1,2 meter, Polybag 50 L",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 906674.95,
+   "detail": []
+  },
+  {
+   "no": "723",
+   "uraian": "B.00112 1 m2 Pekerjaan Plafond Gypsum Board 9 mm Rangka Hollow Galvanis 40x40",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 496594.15,
+   "detail": []
+  },
+  {
+   "no": "724",
+   "uraian": "D.5.4.1.4 Pemasangan 1 Unit Intercom",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3246720.25,
+   "detail": []
+  },
+  {
+   "no": "725",
+   "uraian": "B.00111 1 m2 Pekerjaan Plafond GRC Board 6 mm Rangka Hollow Galvanis 40x40",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 518618.95,
+   "detail": []
+  },
+  {
+   "no": "726",
+   "uraian": "D.5.4.1.1 Pemasangan 1 Unit MCP-FA (Semi Addressable 2 Loop)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 55806476.65,
+   "detail": []
+  },
+  {
+   "no": "727",
+   "uraian": "B.00110 - Pemasangan Fitting Pipa",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 69575.0,
+   "detail": []
+  },
+  {
+   "no": "728",
+   "uraian": "B.00134 Pemasangan Jendela Kaca Swing Kusen Aluminium ukuran 140 cm x 135 cm",
+   "satuan": "Buah",
+   "kategori": "Arsitektur",
+   "harga": 2167258.63,
+   "detail": []
+  },
+  {
+   "no": "729",
+   "uraian": "B.00125 Pembuatan dan Pemasangan 1 buah Rooster aluminium",
+   "satuan": "Buah",
+   "kategori": "Arsitektur",
+   "harga": 118632.16,
+   "detail": []
+  },
+  {
+   "no": "730",
+   "uraian": "D.3.10.4.3 Pemasangan 1 m2 Batu Koral Putih",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 423822.15,
+   "detail": []
+  },
+  {
+   "no": "731",
+   "uraian": "5.4.3.21 Pemasangan 1 Unit UPS 1 KVA (Inverter, Rectifier, Battery Backup 30 Menit)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 6250333.0,
+   "detail": []
+  },
+  {
+   "no": "732",
+   "uraian": "B.00109 - Pekerjaan Testing Commisioning Sistem Aktif",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3045000.0,
+   "detail": []
+  },
+  {
+   "no": "733",
+   "uraian": "D.3.10.4.3 Pemasangan 1 m2 Lantai Batu Andesit",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 497823.5,
+   "detail": []
+  },
+  {
+   "no": "734",
+   "uraian": "D.5.4.3.4 Pemasangan 1 Unit Speaker Selector 10 Zone",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3950389.15,
+   "detail": []
+  },
+  {
+   "no": "735",
+   "uraian": "5.4.3.26 Pemasangan 1 Unit Equalizer",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2680169.74,
+   "detail": []
+  },
+  {
+   "no": "736",
+   "uraian": "D.5.4.3.4 Pemasangan 1 Unit Mixer Pre Amplifier",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 6612926.65,
+   "detail": []
+  },
+  {
+   "no": "737",
+   "uraian": "D.5.4.3.4 Pemasangan 1 Unit Mixer Amplifier 1 x 240 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 5628814.15,
+   "detail": []
+  },
+  {
+   "no": "738",
+   "uraian": "D.4.1.4.2.16 Penanaman 1 m2 Semak, Spider Lily (Hymenocallis), 16 Buah/m2, Polybag 11 L",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 144586.05,
+   "detail": []
+  },
+  {
+   "no": "739",
+   "uraian": "D.5.4.3.23 Pemasangan 1 Unit UPS 3 kVA (Inverter, Rectifier, Battery VRLA rechargeable 4 H)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 18313257.8,
+   "detail": []
+  },
+  {
+   "no": "740",
+   "uraian": "B.00108 - Pekerjaan Testing Commisioning Sistem Fire Alarm",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2500000.0,
+   "detail": []
+  },
+  {
+   "no": "741",
+   "uraian": "D.4.1.2.5.9 Penanaman 1 Buah Pohon Besar Pule (Alstonia scholaris), Diameter 7-15 cm, Tinggi Diatas 5 meter, Polybag 100L",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 1466419.05,
+   "detail": []
+  },
+  {
+   "no": "742",
+   "uraian": "4.1.2.5.9 Penanaman 1 Buah Pohon Besar Ketapang Kencana (Terminalia Mantaly), Diameter 7-15 cm, Tinggi Diatas 5 meter, Polybag 100L",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 1349780.3,
+   "detail": []
+  },
+  {
+   "no": "743",
+   "uraian": "4.1.4.2.22 Penanaman 1 m2 Semak, Ruelia / Kencana Ungu (Ruellia Simplex), 16 Buah/m2, Polybag 11 L",
+   "satuan": "M2",
+   "kategori": "Site Development",
+   "harga": 89386.05,
+   "detail": []
+  },
+  {
+   "no": "744",
+   "uraian": "5.4.1.12 Pemasangan 1 Unit Fix Heat Detector Konvensional",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 232647.96,
+   "detail": []
+  },
+  {
+   "no": "745",
+   "uraian": "4.1.3.3.1 Penanaman 1 Buah Palem Besar, Palem Ekor Tupai (Wodyetia Bifurcata), Diameter 7-15 cm, Tinggi 3 3,8 meter, Polybag 100L",
+   "satuan": "Buah",
+   "kategori": "Site Development",
+   "harga": 866780.3,
+   "detail": []
+  },
+  {
+   "no": "746",
+   "uraian": "5.4.1.10 Pemasangan 1 Unit Smoke Detector Konvensional",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 364869.21,
+   "detail": []
+  },
+  {
+   "no": "747",
+   "uraian": "D.5.1.1.6.6 Pemasangan 1 m Kabel FRC 2 x 1,5 mm2 + PVC Conduit HI 20 mm",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 54167.3,
+   "detail": []
+  },
+  {
+   "no": "748",
+   "uraian": "5.4.1.17 Pemasangan 1 Unit Alarm Bell",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 392949.34,
+   "detail": []
+  },
+  {
+   "no": "749",
+   "uraian": "D.5.1.1.2.1a Pemasangan 1 m Kabel NYA 2 x ( 1 x 1,5 mm2 ) + PVC Conduit HI 20 mm",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 25847.4,
+   "detail": []
+  },
+  {
+   "no": "750",
+   "uraian": "D.5.4.3.1 Pemasangan 1 Unit Main Distribution Frame Fire Alarm",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1183841.05,
+   "detail": []
+  },
+  {
+   "no": "751",
+   "uraian": "B.00107 Pemasangan Panel LVMDP 3 phase daya 197 KVA",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 13570000.0,
+   "detail": []
+  },
+  {
+   "no": "752",
+   "uraian": "D.5.3.1.3 Pemasangan 1 Buah Lampu LED Panel 20 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 796042.65,
+   "detail": []
+  },
+  {
+   "no": "753",
+   "uraian": "D.5.3.1.9 Pemasangan 1 Unit Lampu Steplight 5 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 403566.05,
+   "detail": []
+  },
+  {
+   "no": "754",
+   "uraian": "D.5.3.1.9 Pemasangan 1 Unit Lampu Sorot LED 20 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 213689.55,
+   "detail": []
+  },
+  {
+   "no": "755",
+   "uraian": "5.3.1.48 Pemasangan 1 Unit Downlight LED 17 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 254960.84,
+   "detail": []
+  },
+  {
+   "no": "756",
+   "uraian": "B.00106 Instalasi Exhaust Fan 1 Phase",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 705498.55,
+   "detail": []
+  },
+  {
+   "no": "757",
+   "uraian": "5.4.3.27 Pemasangan 1 Unit Volume Control",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 341618.69,
+   "detail": []
+  },
+  {
+   "no": "758",
+   "uraian": "D.5.4.3.15 Pemasangan 1 Unit Box Speaker Aktif",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 7376878.55,
+   "detail": []
+  },
+  {
+   "no": "759",
+   "uraian": "B.00105 Pengadaan & penyambungan kabel antar peralatan utama sistem Aktif (Data, IP CCTV & Access Point)",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2550000.0,
+   "detail": []
+  },
+  {
+   "no": "760",
+   "uraian": "B.00104 Sistem Pengkabelan Perangkat Utama",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3000000.0,
+   "detail": []
+  },
+  {
+   "no": "761",
+   "uraian": "D.5.4.5.2 Pemasangan 1 Unit Farm Switch 24 Port 10/100/1000 Mbps",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1753399.25,
+   "detail": []
+  },
+  {
+   "no": "762",
+   "uraian": "B.00103 Passive Optical Splitter (POS) 1:4",
+   "satuan": "Set",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 152950.0,
+   "detail": []
+  },
+  {
+   "no": "763",
+   "uraian": "D.5.4.1.37 Pemasangan 1 Unit UPS 10 KVA (Inverter, Rectifier, Battery Backup 1 Jam)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 68093652.8,
+   "detail": []
+  },
+  {
+   "no": "764",
+   "uraian": "B.00102 IPTV Head End + Middleware Navicom",
+   "satuan": "Set",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 26162500.0,
+   "detail": []
+  },
+  {
+   "no": "765",
+   "uraian": "D.5.3.1.42 Pemasangan 1m2 Kabel Fiber Optic 8 Core (Multimode)",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 78365.6,
+   "detail": []
+  },
+  {
+   "no": "766",
+   "uraian": "5.4.5.16 Pemasangan 1 Unit Wall Mounted Rack 15U",
+   "satuan": "Set",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3788119.23,
+   "detail": []
+  },
+  {
+   "no": "767",
+   "uraian": "D.3.13.4 Pembuatan dan Pemasangan 1 m Railing Besi Pengaman Tinggi 1.2 m",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 547984.2,
+   "detail": []
+  },
+  {
+   "no": "768",
+   "uraian": "5.2.6 Pemasangan 1 Unit Grounding Test Box",
+   "satuan": "Set",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 3248212.24,
+   "detail": []
+  },
+  {
+   "no": "769",
+   "uraian": "D.5.1.1.2.14 Pemasangan 1 m' Kabel NYA 1 x 70 mm2",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 239428.85,
+   "detail": []
+  },
+  {
+   "no": "770",
+   "uraian": "B.00101 Obstruction Light 60 Watt c/w kabel dan kontrolnya",
+   "satuan": "Set",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2702500.0,
+   "detail": []
+  },
+  {
+   "no": "771",
+   "uraian": "D.1.2.1.1.1 Penggalian 1 m3 tanah biasa sedalam s.d. 1 m untuk volume s.d. 200 m3 cara manual",
+   "satuan": "M3",
+   "kategori": "Struktur",
+   "harga": 201551.3,
+   "detail": []
+  },
+  {
+   "no": "772",
+   "uraian": "B.00100 Pekerjaan Testing Commisioning Bangunan Utama",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 22500000.0,
+   "detail": []
+  },
+  {
+   "no": "773",
+   "uraian": "D.5.1.5.13 Pemasangan 1 titik Instalasi Stop Kontak Lantai",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 694049.07,
+   "detail": []
+  },
+  {
+   "no": "774",
+   "uraian": "D.5.1.5.13 Pemasangan 1 titik Instalasi Stop Kontak AC",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 694049.07,
+   "detail": []
+  },
+  {
+   "no": "775",
+   "uraian": "B.00098 1 Unit Daun Pintu Frameless Kaca Tempered 12 Mm (0.9 X 2.10) M",
+   "satuan": "Unit",
+   "kategori": "Arsitektur",
+   "harga": 9128488.4,
+   "detail": []
+  },
+  {
+   "no": "776",
+   "uraian": "B.00097 1 Unit Daun Pintu Frameless Kaca Tempered 12 Mm (0.8 X 2.10) M",
+   "satuan": "Unit",
+   "kategori": "Arsitektur",
+   "harga": 8663949.35,
+   "detail": []
+  },
+  {
+   "no": "777",
+   "uraian": "D.5.1.1.3.7 Pemasangan 1 m Kabel NYM 3 x 2,5 mm2 + Conduit dia 20 mm",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 52420.45,
+   "detail": []
+  },
+  {
+   "no": "778",
+   "uraian": "D.5.3.1.13 Pemasangan 1 buah Lampu Indirect 18 Watt T5",
+   "satuan": "Buah",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 184474.95,
+   "detail": []
+  },
+  {
+   "no": "779",
+   "uraian": "B.00096 - Kabel N2XSEBY 3 x 120 mm + NYY 1 x 120mm",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2131891.85,
+   "detail": []
+  },
+  {
+   "no": "780",
+   "uraian": "B.00095 - Pemasangan Kabel NYY 4 x 4 mm + NYA 4",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 104525.8,
+   "detail": []
+  },
+  {
+   "no": "781",
+   "uraian": "B.00094 - Pemasangan Kabel NYY 4 x 10 mm + NYA 10",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 212899.5,
+   "detail": []
+  },
+  {
+   "no": "782",
+   "uraian": "B.00093 - Pemasangan Kabel NYY 4 x 16 mm + NYA 16",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 308357.55,
+   "detail": []
+  },
+  {
+   "no": "783",
+   "uraian": "B.00092 - Pemasangan Kabel NYY 4 x 6 mm + NYA 6",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 134863.95,
+   "detail": []
+  },
+  {
+   "no": "784",
+   "uraian": "2.2.2.5.6 Per-m' penetrasi Turap Beton tulang pre-cast W-600; lebar 1,0 m; pjg - 4 m'; berat 375 kg/m' (Untuk Bangunan Gedung)",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 186171.9,
+   "detail": []
+  },
+  {
+   "no": "785",
+   "uraian": "2.2.2.5.5 Per-m' penetrasi Turap Beton tulang pre-cast W-400; lebar 1,0 m; pjg - 4 m'; berat 350 kg/m'",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 171657.31,
+   "detail": []
+  },
+  {
+   "no": "786",
+   "uraian": "2.2.2.5.4 Per-m' penetrasi turap beton pre-cast 32 x 50 cm; pjg - 4 m'; berat 400 kg/m'",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 139336.23,
+   "detail": []
+  },
+  {
+   "no": "787",
+   "uraian": "2.2.2.5.3 Per-m' penetrasi turap beton pre-cast 22 X 50 cm; pjg - 4 m'; berat 275 kg/m'",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 133919.39,
+   "detail": []
+  },
+  {
+   "no": "788",
+   "uraian": "2.2.2.5.2 Per-m' penetrasi turap beton pre-cast 15 x 40 cm; pjg - 4 m'; berat 150 kg/m'",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 93929.19,
+   "detail": []
+  },
+  {
+   "no": "789",
+   "uraian": "2.2.2.5.1 Per-m' penetrasi turap beton pre-cast 12 x 30 cm; pjg - 4 m'; berat 100 kg/m'",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 76093.2,
+   "detail": []
+  },
+  {
+   "no": "790",
+   "uraian": "D.6.1.2.6 Pemasangan 1 Unit Pompa Jett Kapasitas 250 Watt",
+   "satuan": "Unit",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 5524830.0,
+   "detail": []
+  },
+  {
+   "no": "791",
+   "uraian": "5.3.1.51 Pemasangan 1 Unit Downlight 13 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 195379.34,
+   "detail": []
+  },
+  {
+   "no": "792",
+   "uraian": "2.2.2.4.19 Per-m' pengelasan Tiang Beton tebal 10 mm",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 55504.29,
+   "detail": []
+  },
+  {
+   "no": "793",
+   "uraian": "2.2.2.4.18 Per-m' pengelasan Tiang Beton tebal 8 mm",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 36338.59,
+   "detail": []
+  },
+  {
+   "no": "794",
+   "uraian": "2.2.2.4.17 Per-m' pengelasan Tiang Beton tebal 6 mm",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 21475.69,
+   "detail": []
+  },
+  {
+   "no": "795",
+   "uraian": "2.2.2.4.16 Per-m' pengelasan Tiang Beton tebal 5 mm",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 16341.12,
+   "detail": []
+  },
+  {
+   "no": "796",
+   "uraian": "2.2.2.4.15 Per-m' penetrasi Spun Pile Diameter 60 cm secara mekanis",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 233316.19,
+   "detail": []
+  },
+  {
+   "no": "797",
+   "uraian": "2.2.2.4.14 Per-m' penetrasi Spun Pile Diameter 50 cm secara mekanis",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 219269.15,
+   "detail": []
+  },
+  {
+   "no": "798",
+   "uraian": "2.2.2.4.13 Per-m' penetrasi Spun Pile Diameter 45 cm secara mekanis",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 208048.5,
+   "detail": []
+  },
+  {
+   "no": "799",
+   "uraian": "2.2.2.4.12 Per-m' penetrasi Spun Pile Diameter 40 cm secara mekanis",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 184895.52,
+   "detail": []
+  },
+  {
+   "no": "800",
+   "uraian": "2.2.2.4.11 Per-m' penetrasi Spun Pile Diameter 35 cm secara mekanis",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 158561.77,
+   "detail": []
+  },
+  {
    "no": "801",
    "uraian": "2.2.2.4.10 Per-m' penetrasi Spun Pile Diameter 30 cm secara mekanis",
    "satuan": "M",
@@ -5599,806 +6383,6 @@
    "detail": []
   },
   {
-   "no": "901",
-   "uraian": "5.3.1.23 Pemasangan 1 Unit Fitting E27 + 9 Watt LED",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 137189.34,
-   "detail": []
-  },
-  {
-   "no": "902",
-   "uraian": "D.5.3.1.6 Pemasangan 1 Unit Fitting E27 + 18 Watt LED",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 165376.9,
-   "detail": []
-  },
-  {
-   "no": "903",
-   "uraian": "5.6.1.19 Pemasangan 1 Unit Flow Meter Analog dia. 100 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 3816462.0,
-   "detail": []
-  },
-  {
-   "no": "904",
-   "uraian": "5.6.1.20 Pemasangan 1 Unit Flow Meter Analog dia. 200 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 7988020.0,
-   "detail": []
-  },
-  {
-   "no": "905",
-   "uraian": "5.6.1.21 Pemasangan 1 Unit Landing Valve 2,5\"",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 16824151.65,
-   "detail": []
-  },
-  {
-   "no": "906",
-   "uraian": "5.2.18 Pemasangan 1 buah 5/8\" x 1800 mm Extensible Copperbond Rod",
-   "satuan": "Buah",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 427262.24,
-   "detail": []
-  },
-  {
-   "no": "907",
-   "uraian": "5.2.15 Pemasangan 1 Unit 15 x 500 mm Alumunium Air Rod",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 269453.49,
-   "detail": []
-  },
-  {
-   "no": "908",
-   "uraian": "5.2.16 Pemasangan 1 Unit 15 x 500 mm Copper Air Rod",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 347567.24,
-   "detail": []
-  },
-  {
-   "no": "909",
-   "uraian": "5.2.17 Pemasangan 1 m' 25 x 3 mm Bare Alumunium Tape",
-   "satuan": "M",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 94126.09,
-   "detail": []
-  },
-  {
-   "no": "910",
-   "uraian": "5.2.22 Pemasangan 1 buah 1\" Rod Coupling",
-   "satuan": "Buah",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 233050.24,
-   "detail": []
-  },
-  {
-   "no": "911",
-   "uraian": "5.2.14 Pemasangan 1 Unit Copper Air Terminal Base 15 mm (Dudukan)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 353765.54,
-   "detail": []
-  },
-  {
-   "no": "912",
-   "uraian": "5.2.13 Pemasangan 1 Unit Clamp PVC 1\"",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 11806.22,
-   "detail": []
-  },
-  {
-   "no": "913",
-   "uraian": "5.2.12 Pemasangan 1 Unit Clamp BC L ukuran BC 70mm2",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 46091.28,
-   "detail": []
-  },
-  {
-   "no": "914",
-   "uraian": "5.2.10 Pemasangan 1 Unit Polymer Inspection Pit",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 892314.19,
-   "detail": []
-  },
-  {
-   "no": "915",
-   "uraian": "5.2.9 Pemasangan 1 Unit Rod to Cable Clamp (Type GUV)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 328378.43,
-   "detail": []
-  },
-  {
-   "no": "916",
-   "uraian": "5.2.8 Pemasangan 1 Unit 5/8\" Driving Stud",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 63023.3,
-   "detail": []
-  },
-  {
-   "no": "917",
-   "uraian": "5.2.7 Pemasangan 1 Unit 5/8\" Rod Coupling",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 451124.74,
-   "detail": []
-  },
-  {
-   "no": "918",
-   "uraian": "5.2.5 Pemasangan 1 Unit Bimetallic Connector",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 153698.68,
-   "detail": []
-  },
-  {
-   "no": "919",
-   "uraian": "5.4.5.14 Pemasangan 1 Unit Touch Screen Panel 12\"",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 4418334.64,
-   "detail": []
-  },
-  {
-   "no": "920",
-   "uraian": "5.4.5.13 Pemasangan 1 Unit Touch Screen Panel 10\"",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 2405322.28,
-   "detail": []
-  },
-  {
-   "no": "921",
-   "uraian": "5.4.5.12 Pemasangan 1 Unit Touch Screen Panel 7\"",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1190922.28,
-   "detail": []
-  },
-  {
-   "no": "922",
-   "uraian": "5.5.2.46 Pemasangan 1 Titik Kabel Kontrol Fan NYM 3 x 2,5 mm2",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 344304.61,
-   "detail": []
-  },
-  {
-   "no": "923",
-   "uraian": "5.4.6.6 Pemasangan 1 Unit Antena VHF",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 423228.52,
-   "detail": []
-  },
-  {
-   "no": "924",
-   "uraian": "5.4.6.5 Pemasangan 1 Unit Antena UHF",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 511677.9,
-   "detail": []
-  },
-  {
-   "no": "925",
-   "uraian": "B.00059 1 Unit Instalasi Exhaust Fan 160 cmh",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 674126.55,
-   "detail": []
-  },
-  {
-   "no": "926",
-   "uraian": "5.4.6.1 Pemasangan 1 titik Instalasi TV",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 652114.32,
-   "detail": []
-  },
-  {
-   "no": "927",
-   "uraian": "5.5.2.22 Pemasangan 1 Unit Intake Grille 600 x 300 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 292784.34,
-   "detail": []
-  },
-  {
-   "no": "928",
-   "uraian": "5.5.2.23 Pemasangan 1 Unit Intake Grille 650 x 350 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 349709.34,
-   "detail": []
-  },
-  {
-   "no": "929",
-   "uraian": "5.5.2.24 Pemasangan 1 Unit Intake Grille 800 x 350 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 392534.23,
-   "detail": []
-  },
-  {
-   "no": "930",
-   "uraian": "5.5.2.25 Pemasangan 1 Unit Intake Grille 800 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 418909.48,
-   "detail": []
-  },
-  {
-   "no": "931",
-   "uraian": "5.5.2.26 Pemasangan 1 Unit Intake Louvre 700 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 580208.83,
-   "detail": []
-  },
-  {
-   "no": "932",
-   "uraian": "5.5.2.27 Pemasangan 1 Unit Fan Louvre 750 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 534036.33,
-   "detail": []
-  },
-  {
-   "no": "933",
-   "uraian": "5.5.2.28 Pemasangan 1 Unit Fan Louvre 900 x 500 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 695079.23,
-   "detail": []
-  },
-  {
-   "no": "934",
-   "uraian": "5.5.2.29 Pemasangan 1 Unit Fan Louvre 1.000 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 873832.13,
-   "detail": []
-  },
-  {
-   "no": "935",
-   "uraian": "5.5.2.30 Pemasangan 1 Unit Fan Louvre 1.000 x 450 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 913047.13,
-   "detail": []
-  },
-  {
-   "no": "936",
-   "uraian": "5.5.2.31 Pemasangan 1 Unit Exhaust Grille 150 x 150 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 190635.59,
-   "detail": []
-  },
-  {
-   "no": "937",
-   "uraian": "5.5.2.32 Pemasangan 1 Unit Exhaust Grille 200 x 200 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 254328.34,
-   "detail": []
-  },
-  {
-   "no": "938",
-   "uraian": "5.5.2.33 Pemasangan 1 Unit Exhaust Grille 600 x 300 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 319602.34,
-   "detail": []
-  },
-  {
-   "no": "939",
-   "uraian": "5.5.2.34 Pemasangan 1 Unit Exhaust Grille 650 x 350 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 364889.34,
-   "detail": []
-  },
-  {
-   "no": "940",
-   "uraian": "5.5.2.35 Pemasangan 1 Unit Exhaust Grille 900 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 465777.73,
-   "detail": []
-  },
-  {
-   "no": "941",
-   "uraian": "5.5.2.36 Pemasangan 1 Unit Exhaust Louvre 200 x 200 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 387928.83,
-   "detail": []
-  },
-  {
-   "no": "942",
-   "uraian": "5.5.2.37 Pemasangan 1 Unit Exhaust Louvre 450 x 250 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 460033.83,
-   "detail": []
-  },
-  {
-   "no": "943",
-   "uraian": "5.5.2.38 Pemasangan 1 Unit Exhaust Louvre 400 x 300 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 539981.83,
-   "detail": []
-  },
-  {
-   "no": "944",
-   "uraian": "5.5.2.39 Pemasangan 1 Unit Exhaust Louvre 750 x 350 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 793614.33,
-   "detail": []
-  },
-  {
-   "no": "945",
-   "uraian": "5.1.1.3.7 Pemasangan 1 m Kabel NYM 3 x 2,5 mm2",
-   "satuan": "M",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 53929.61,
-   "detail": []
-  },
-  {
-   "no": "946",
-   "uraian": "5.5.2.40 Pemasangan 1 Unit Exhaust Louvre 800 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1115691.73,
-   "detail": []
-  },
-  {
-   "no": "947",
-   "uraian": "5.5.2.41 Pemasangan 1 Unit Exhaust Louvre 850 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1329105.63,
-   "detail": []
-  },
-  {
-   "no": "948",
-   "uraian": "5.5.2.42 Pemasangan 1 Unit Exhaust Louvre 900 x 500 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1391596.63,
-   "detail": []
-  },
-  {
-   "no": "949",
-   "uraian": "5.5.2.43 Pemasangan 1 Unit Exhaust Louvre 1.000 x 400 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1812850.03,
-   "detail": []
-  },
-  {
-   "no": "950",
-   "uraian": "5.5.2.44 Pemasangan 1 Unit Exhaust Louvre 1.000 x 450 mm",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 2223975.03,
-   "detail": []
-  },
-  {
-   "no": "951",
-   "uraian": "3.18.5.6 Pemasangan 1 Buah Bathtub",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 10228797.81,
-   "detail": []
-  },
-  {
-   "no": "952",
-   "uraian": "3.18.5.5 Pemasangan 1 Buah Bak Beton volume 1 m3",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 12240656.3,
-   "detail": []
-  },
-  {
-   "no": "953",
-   "uraian": "3.18.5.4 Pemasangan 1 Buah Bak Fibreglass Volume 1.0 m3",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 2146642.14,
-   "detail": []
-  },
-  {
-   "no": "954",
-   "uraian": "3.18.5.3 Pemasangan 1 Buah Bak Fibreglass Volume 0.3 m3",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 2491535.33,
-   "detail": []
-  },
-  {
-   "no": "955",
-   "uraian": "3.18.5.2 Pemasangan 1 Buah Bak Mandi Pasangan Bata Volume 0,30 m3",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 4657314.39,
-   "detail": []
-  },
-  {
-   "no": "956",
-   "uraian": "3.18.5.1 Pemasangan 1 Buah Bak Mandi Teraso Volume 0,30 m3",
-   "satuan": "Buah",
-   "kategori": "Arsitektur",
-   "harga": 3728401.09,
-   "detail": []
-  },
-  {
-   "no": "957",
-   "uraian": "5.5.1.18 Pemasangan 1 Unit AC Cassette Kap : 54.600 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 73716759.59,
-   "detail": []
-  },
-  {
-   "no": "958",
-   "uraian": "5.5.1.17 Pemasangan 1 Unit AC Cassette Kap : 47.800 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 73222269.45,
-   "detail": []
-  },
-  {
-   "no": "959",
-   "uraian": "5.5.1.15 Pemasangan 1 Unit AC Cassette Kap : 30.700 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 30085989.25,
-   "detail": []
-  },
-  {
-   "no": "960",
-   "uraian": "5.5.1.14 Pemasangan 1 Unit AC Cassette Kap : 24.200 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 30085959.12,
-   "detail": []
-  },
-  {
-   "no": "961",
-   "uraian": "5.5.1.12 Pemasangan 1 Unit AC Cassette Kap : 15.400 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 28745164.55,
-   "detail": []
-  },
-  {
-   "no": "962",
-   "uraian": "7.3.2 1 Ton Pekerjaan Lapis Aus (AC-WC)",
-   "satuan": "Ton",
-   "kategori": "Site Development",
-   "harga": 1500725.85,
-   "detail": []
-  },
-  {
-   "no": "963",
-   "uraian": "6.5.15.1 Pemasangan 1 buah vent cap, Dia. 2\" (50 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 183892.59,
-   "detail": []
-  },
-  {
-   "no": "964",
-   "uraian": "6.5.15.2 Pemasangan 1 buah vent cap, Dia. 3\" (80 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 280248.57,
-   "detail": []
-  },
-  {
-   "no": "965",
-   "uraian": "6.5.15.3 Pemasangan 1 buah vent cap, Dia. 4\" (100 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 415730.98,
-   "detail": []
-  },
-  {
-   "no": "966",
-   "uraian": "6.5.8.10 Pemasangan 1 buah butterfly valve, DN 14\" (350 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 24185810.5,
-   "detail": []
-  },
-  {
-   "no": "967",
-   "uraian": "6.5.8.9 Pemasangan 1 buah butterfly valve, DN 12\" (300 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 14498850.89,
-   "detail": []
-  },
-  {
-   "no": "968",
-   "uraian": "6.5.8.8 Pemasangan 1 buah butterfly valve, DN 10\" (250 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 11476646.83,
-   "detail": []
-  },
-  {
-   "no": "969",
-   "uraian": "6.5.8.7 Pemasangan 1 buah butterfly valve, DN 8\" (200 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 8893116.67,
-   "detail": []
-  },
-  {
-   "no": "970",
-   "uraian": "6.5.8.6 Pemasangan 1 buah butterfly valve, DN 6\" (150 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 4764207.34,
-   "detail": []
-  },
-  {
-   "no": "971",
-   "uraian": "7.3.1 1 Ton Pekerjaan Lapis Antara (AC-BC)",
-   "satuan": "Ton",
-   "kategori": "Site Development",
-   "harga": 1574899.7,
-   "detail": []
-  },
-  {
-   "no": "972",
-   "uraian": "6.5.8.5 Pemasangan 1 buah butterfly valve, DN 5\" (125 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 3895620.89,
-   "detail": []
-  },
-  {
-   "no": "973",
-   "uraian": "6.5.8.4 Pemasangan 1 buah butterfly valve, DN 4\" (100 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 3027465.01,
-   "detail": []
-  },
-  {
-   "no": "974",
-   "uraian": "6.5.8.3 Pemasangan 1 buah butterfly valve, DN 3\" (80 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 2306384.04,
-   "detail": []
-  },
-  {
-   "no": "975",
-   "uraian": "6.5.8.2 Pemasangan 1 buah butterfly valve, DN 2-1/2\" (65 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 1786626.76,
-   "detail": []
-  },
-  {
-   "no": "976",
-   "uraian": "6.5.8.1 Pemasangan 1 buah butterfly valve, DN 2\" (50 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 1620853.98,
-   "detail": []
-  },
-  {
-   "no": "977",
-   "uraian": "6.5.17.2 Pemasangan 1 buah Automatic Air Vent, Dia. 1\" (25 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 1182070.82,
-   "detail": []
-  },
-  {
-   "no": "978",
-   "uraian": "6.5.17.1 Pemasangan 1 buah Automatic Air Vent, Dia. 1/2\" (15 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 990430.41,
-   "detail": []
-  },
-  {
-   "no": "979",
-   "uraian": "7.2.2.4 1 m3 Perkerasan beton Sc 3,8 MPa (Setara f'c 30 MPa) untuk Jalan Akses/Penghubung (Jalan Kolektor) Ready Mixed",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 3033964.68,
-   "detail": []
-  },
-  {
-   "no": "980",
-   "uraian": "7.2.2.3 1 m3 Perkerasan beton Sc 3,5 MPa (Setara f'c 25 MPa) untuk Jalan Lingkungan (Jalan Lokal) Ready Mixed",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 2476400.69,
-   "detail": []
-  },
-  {
-   "no": "981",
-   "uraian": "7.2.2.2 1 m3 Perkerasan beton Sc 3,8 MPa (Setara f'c 30 MPa) untuk Jalan Akses/Penghubung (Jalan Kolektor) semi mekanis",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 3146056.36,
-   "detail": []
-  },
-  {
-   "no": "982",
-   "uraian": "7.2.2.1 1 m3 Perkerasan beton Sc 3,5 MPa (Setara f'c 25 MPa) untuk Jalan Lingkungan (Jalan Lokal) semi mekanis",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 2549829.57,
-   "detail": []
-  },
-  {
-   "no": "983",
-   "uraian": "7.2.1.2 1 m3 Beton Kurus f'c 10 MPa menggunakan Ready Mixed",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 1962255.05,
-   "detail": []
-  },
-  {
-   "no": "984",
-   "uraian": "7.2.1.1 1 m3 Beton Kurus f'c 10 MPa secara Semi Mekanis",
-   "satuan": "M3",
-   "kategori": "Site Development",
-   "harga": 1922066.75,
-   "detail": []
-  },
-  {
-   "no": "985",
-   "uraian": "7.1.1.8 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 8 cm f'c 25 MPa dan Pengunci Topi Uskup untuk Jalan Akses/Penghubung (Jalan Kolektor) secara semi mekanis",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 453828.44,
-   "detail": []
-  },
-  {
-   "no": "986",
-   "uraian": "7.1.1.7 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 8 cm f'c 20 MPa dan Pengunci Topi Uskup untuk Jalan Lingkungan (Jalan Lokal) secara semi mekanis",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 195274.94,
-   "detail": []
-  },
-  {
-   "no": "987",
-   "uraian": "7.1.1.6 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 8 cm f'c 25 MPa dan Pengunci Topi Uskup untuk Jalan Akses/Penghubung (Jalan Kolektor) secara manual",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 491512.54,
-   "detail": []
-  },
-  {
-   "no": "988",
-   "uraian": "7.1.1.5 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 8 cm f'c 20 MPa dan Pengunci Topi Uskup untuk Jalan Lingkungan (Jalan Lokal) secara manual",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 234315.04,
-   "detail": []
-  },
-  {
-   "no": "989",
-   "uraian": "7.1.1.4 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 6 cm f'c 25 MPa dan Pengunci Topi Uskup untuk Jalan Akses/Penghubung (Jalan Kolektor) secara semi mekanis",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 440514.37,
-   "detail": []
-  },
-  {
-   "no": "990",
-   "uraian": "6.5.24.1 Pemasangan 1 buah DOP PVC, Dia. 3\" (80 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 68410.82,
-   "detail": []
-  },
-  {
-   "no": "991",
-   "uraian": "6.5.24.2 Pemasangan 1 buah DOP PVC, Dia. 4\" (100 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 113619.06,
-   "detail": []
-  },
-  {
-   "no": "992",
-   "uraian": "6.5.24.3 Pemasangan 1 buah DOP PVC, Dia. 6\" (150 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 197965.82,
-   "detail": []
-  },
-  {
-   "no": "993",
-   "uraian": "7.1.1.3 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 6 cm f'c 20 MPa dan Pengunci Topi Uskup untuk Jalan Lingkungan (Jalan Lokal) secara semi mekanis",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 176071.87,
-   "detail": []
-  },
-  {
-   "no": "994",
-   "uraian": "7.1.1.2 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 6 cm f'c 25 MPa dan Pengunci Topi Uskup untuk Jalan Akses/Penghubung (Jalan Kolektor) secara manual",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 478575.04,
-   "detail": []
-  },
-  {
-   "no": "995",
-   "uraian": "7.1.1.1 Pemasangan 1 m2 Paving block (Blok Beton) Natural Tebal 6 cm f'c 20 MPa dan Pengunci Topi Uskup untuk Jalan Lingkungan (Jalan Lokal) secara manual",
-   "satuan": "M2",
-   "kategori": "Site Development",
-   "harga": 214132.54,
-   "detail": []
-  },
-  {
-   "no": "996",
-   "uraian": "5.5.2.45 Pemasangan 1 Titik Kabel Power Fan NYM 3 x 2.5 mm2",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 669179.61,
-   "detail": []
-  },
-  {
-   "no": "997",
-   "uraian": "6.5.16.6 Pemasangan 1 buah PRV, Dia. 8\" (200 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 123204710.3,
-   "detail": []
-  },
-  {
-   "no": "998",
-   "uraian": "6.5.16.5 Pemasangan 1 buah PRV, Dia. 6\" (150 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 89392127.37,
-   "detail": []
-  },
-  {
-   "no": "999",
-   "uraian": "6.5.16.1 Pemasangan 1 buah PRV, Dia. 2\" (50 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 30766000.8,
-   "detail": []
-  },
-  {
-   "no": "1000",
-   "uraian": "6.5.16.2 Pemasangan 1 buah PRV, Dia. 2-1/2\" (65 mm)",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 33618317.81,
-   "detail": []
-  },
-  {
    "no": "1001",
    "uraian": "6.5.16.3 Pemasangan 1 buah PRV, Dia. 3\" (80 mm)",
    "satuan": "Buah",
@@ -7196,6 +7180,806 @@
    "satuan": "M3",
    "kategori": "Struktur",
    "harga": 67967169.04,
+   "detail": []
+  },
+  {
+   "no": "1101",
+   "uraian": "6.5.6.9 Pemasangan 1 buah foot valve, DN 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 3984265.01,
+   "detail": []
+  },
+  {
+   "no": "1102",
+   "uraian": "1.6.11 Bongkar 1 m3 kuda-kuda/ gording/ balok kayu dan ditempatkan di penyimpanan sementara (bongkaran tidak dipakai kembali",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 3711896.34,
+   "detail": []
+  },
+  {
+   "no": "1103",
+   "uraian": "1.6.10 Bongkar 1 m3 kuda-kuda/ gording/ balok kayu dan ditempatkan di penyimpanan sementara (bongkaran dipakai kembali)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 4089194.93,
+   "detail": []
+  },
+  {
+   "no": "1104",
+   "uraian": "6.5.4.16 Pemasangan 1 buah strainer 16 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 2245602.98,
+   "detail": []
+  },
+  {
+   "no": "1105",
+   "uraian": "6.5.4.19 Pemasangan 1 buah strainer 16 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 7356088.01,
+   "detail": []
+  },
+  {
+   "no": "1106",
+   "uraian": "1.6.8 Bongkar 1 m3 pasangan bata merah dengan jack hammer",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 54582.27,
+   "detail": []
+  },
+  {
+   "no": "1107",
+   "uraian": "1.6.7 Bongkar 1 m3 pasangan bata merah secara manual",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 91454.52,
+   "detail": []
+  },
+  {
+   "no": "1108",
+   "uraian": "1.6.6 Bongkar 1 m3 beton mutu sedang 20 MPa < fc < 40 MPa dengan Jack hammer (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.4.10.4)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 146018.7,
+   "detail": []
+  },
+  {
+   "no": "1109",
+   "uraian": "1.6.5 Bongkar 1 m3 beton mutu rendah fc < 20 MPa dengan Jack hammer ( Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.4.10.3)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 93303.85,
+   "detail": []
+  },
+  {
+   "no": "1110",
+   "uraian": "6.5.3.15 Pemasangan 1 buah check valve 16 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 4093928.98,
+   "detail": []
+  },
+  {
+   "no": "1111",
+   "uraian": "1.6.4 Bongkar 1 m3 beton mutu sedang fc > 20 MPa secara Manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.4.10.2)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 1247870.77,
+   "detail": []
+  },
+  {
+   "no": "1112",
+   "uraian": "6.5.3.18 Pemasangan 1 buah check valve 16 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 9362409.79,
+   "detail": []
+  },
+  {
+   "no": "1113",
+   "uraian": "1.6.3 Bongkar 1 m3 beton mutu rendah fc < 20 MPa secara Manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.4.10.1)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 559390.41,
+   "detail": []
+  },
+  {
+   "no": "1114",
+   "uraian": "6.5.1.20 Pemasangan 1 buah gate valve 16 K, Dia. 1-1/2\" (40 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1608635.38,
+   "detail": []
+  },
+  {
+   "no": "1115",
+   "uraian": "B.00045 1 Buah Pressure Tank Kap. 500 liter",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 14619407.2,
+   "detail": []
+  },
+  {
+   "no": "1116",
+   "uraian": "6.5.1.21 Pemasangan 1 buah gate valve 16 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 2242428.98,
+   "detail": []
+  },
+  {
+   "no": "1117",
+   "uraian": "6.5.1.24 Pemasangan 1 buah gate valve 16 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 10127818.01,
+   "detail": []
+  },
+  {
+   "no": "1118",
+   "uraian": "6.5.1.26 Pemasangan 1 buah gate valve 16 K, Dia. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 18060587.84,
+   "detail": []
+  },
+  {
+   "no": "1119",
+   "uraian": "1.6.2 Bongkar 1 m3 pasangan batu dengan jack hammer untuk bangunan gedung",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 90115.6,
+   "detail": []
+  },
+  {
+   "no": "1120",
+   "uraian": "1.6.1 Bongkar 1 m3 pasangan batu (manual) untuk bangunan gedung",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 343641.09,
+   "detail": []
+  },
+  {
+   "no": "1121",
+   "uraian": "1.5.8 1 m2 Pemasangan Geosynthetic Clay Liner (GCL), secara semi mekanis",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 1148122.83,
+   "detail": []
+  },
+  {
+   "no": "1122",
+   "uraian": "1.5.7 1 m2 Pemasangan Geomembran, t = 1,5 mm, secara semi mekanis",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 54666.38,
+   "detail": []
+  },
+  {
+   "no": "1123",
+   "uraian": "1.5.6 1 m2 Pasangan geotekstil, Tebal (> 800 gr/m2), secara semi mekanis (untuk bangunan gedung)",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 152219.75,
+   "detail": []
+  },
+  {
+   "no": "1124",
+   "uraian": "B.00044 1 Titik Instalasi Kabel Coaxial RG-6 + F Connector",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 370195.35,
+   "detail": []
+  },
+  {
+   "no": "1125",
+   "uraian": "1.5.5 1 m2 Pasangan geotekstil, Tebal (> 800 gr/m2), secara manual (untuk bangunan gedung)",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 160285.32,
+   "detail": []
+  },
+  {
+   "no": "1126",
+   "uraian": "1.5.4 1 m2 Pasangan geotekstil, Tebal Sedang (> 400 s/d < 800 gr/m2), secara Semi Mekanis",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 77834.7,
+   "detail": []
+  },
+  {
+   "no": "1127",
+   "uraian": "1.5.3 1 m2 Pasangan geotekstil, Tebal Sedang (> 400 s/d < 800 gr/m2), secara Manual",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 82802.6,
+   "detail": []
+  },
+  {
+   "no": "1128",
+   "uraian": "1.5.2 1 m2 Pasangan geotekstil,Tipis (> 100 s.d < 400 gr/m2), secara semi mekanis",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 36880.56,
+   "detail": []
+  },
+  {
+   "no": "1129",
+   "uraian": "1.5.1 1 m2 Pasangan geotekstil, Tipis ( > 100 s.d < 400 gr/m2), secara manual (untuk bangunan gedung)",
+   "satuan": "M2",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 40562.54,
+   "detail": []
+  },
+  {
+   "no": "1130",
+   "uraian": "B.00043 1 Buah Splitter 4 Way TV",
+   "satuan": "Buah",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 115759.0,
+   "detail": []
+  },
+  {
+   "no": "1131",
+   "uraian": "B.00042 1 Buah Splitter 2 Way TV",
+   "satuan": "Buah",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 108876.25,
+   "detail": []
+  },
+  {
+   "no": "1132",
+   "uraian": "B.00041 1 Buah Outlet TV",
+   "satuan": "Buah",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 127385.5,
+   "detail": []
+  },
+  {
+   "no": "1133",
+   "uraian": "B.00040 1 m Instalasi Kabel Coaxial RG-11",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 89823.05,
+   "detail": []
+  },
+  {
+   "no": "1134",
+   "uraian": "1.4.2.5 1 m3 Pembuangan tanah lumpur sejauh 5 km",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 543967.21,
+   "detail": []
+  },
+  {
+   "no": "1135",
+   "uraian": "1.4.2.4 1 m3 Pembuangan tanah lumpur sejauh 4 km",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 504288.06,
+   "detail": []
+  },
+  {
+   "no": "1136",
+   "uraian": "1.4.2.3 1 m3 Pembuangan tanah lumpur sejauh 3 km",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 464637.69,
+   "detail": []
+  },
+  {
+   "no": "1137",
+   "uraian": "B.00039 1 m Instalasi Kabel Coaxial RG-6",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 84303.05,
+   "detail": []
+  },
+  {
+   "no": "1138",
+   "uraian": "1.2.5.2.4 Penggalian 1 m3 lumpur > 3 m setiap tambah kedalaman 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.b.4 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 23159.14,
+   "detail": []
+  },
+  {
+   "no": "1139",
+   "uraian": "1.2.5.2.3 Penggalian 1 m3 lumpur sedalam > 2 m s.d 3 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.b.3 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 164784.74,
+   "detail": []
+  },
+  {
+   "no": "1140",
+   "uraian": "1.2.5.2.2 Penggalian 1 m3 lumpur sedalam > 1 m s.d. 2 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.b.2 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 194773.32,
+   "detail": []
+  },
+  {
+   "no": "1141",
+   "uraian": "1.2.5.2.1 Penggalian 1 m3 lumpur sedalam > 0 s.d. 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.b.1 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 99659.62,
+   "detail": []
+  },
+  {
+   "no": "1142",
+   "uraian": "1.2.5.1.6 Penggalian 1 m3 galian lumpur > 3 m setiap tambah dalam 1 m cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.a.6 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 44318.52,
+   "detail": []
+  },
+  {
+   "no": "1143",
+   "uraian": "1.2.5.1.5 Penggalian 1 m3 galian lumpur sedalam > 2 m s.d. 3 m cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.a.5 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 339775.25,
+   "detail": []
+  },
+  {
+   "no": "1144",
+   "uraian": "1.2.5.1.4 Penggalian 1 m3 galian lumpur sedalam > 1 m s.d. 2 m untuk volume > 200 m3 cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.a.4 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 295456.74,
+   "detail": []
+  },
+  {
+   "no": "1145",
+   "uraian": "1.2.5.1.3 Penggalian 1 m3 galian lumpur sedalam > 1 m s.d. 2 m untuk volume s.d 200 m3 cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.a.3 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 402502.31,
+   "detail": []
+  },
+  {
+   "no": "1146",
+   "uraian": "1.2.5.1.2 Penggalian 1 m3 galian lumpur sedalam > 0 s.d. 1 m untuk volume > 200 m3 cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.4.a.2 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 245229.09,
+   "detail": []
+  },
+  {
+   "no": "1147",
+   "uraian": "D.5.4.5.2 Pemasangan 1 Unit Main Switch Hub 48 Port",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 33815399.25,
+   "detail": []
+  },
+  {
+   "no": "1148",
+   "uraian": "5.4.5.2 Pemasangan 1 Unit Main Switch HUB 24 Port",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1947302.01,
+   "detail": []
+  },
+  {
+   "no": "1149",
+   "uraian": "D.5.4.2.4 Pemasangan 1 Unit Network Video Recorder (NVR) Kapasitas 32 Channel + 4 TB Hard disk",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 10819018.3,
+   "detail": []
+  },
+  {
+   "no": "1150",
+   "uraian": "D.5.4.5.10 Pemasangan 1 Unit Wifi Access Point CBW240AC-F",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 5343499.15,
+   "detail": []
+  },
+  {
+   "no": "1151",
+   "uraian": "5.4.2.7 Pemasangan 1 Unit LED Monitor 50 inch",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 6875303.58,
+   "detail": []
+  },
+  {
+   "no": "1152",
+   "uraian": "1.2.4.2.4 Penggalian 1 m3 cadas atau tanah keras > 3 m tiap tambah dalam 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.3.b.4 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 32282.67,
+   "detail": []
+  },
+  {
+   "no": "1153",
+   "uraian": "1.2.4.2.3 Penggalian 1 m3 cadas atau tanah keras sedalam > 2 m s.d. 3 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.3.b.3 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 163716.54,
+   "detail": []
+  },
+  {
+   "no": "1154",
+   "uraian": "1.2.4.2.2 Penggalian 1 m3 cadas atau tanah keras sedalam > 1 m s.d. 2 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.3.b.2 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 134467.97,
+   "detail": []
+  },
+  {
+   "no": "1155",
+   "uraian": "1.2.4.2.1 Penggalian 1 m3 cadas atau tanah keras sedalam > 0 s.d. 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.3.b.1 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 110123.71,
+   "detail": []
+  },
+  {
+   "no": "1156",
+   "uraian": "1.2.3.2.4 Penggalian 1 m3 tanah berbatu > 3 m, setiap tambah dalam 1 m dengan cara semi mekanis ( Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.2.b.4 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 44785.2,
+   "detail": []
+  },
+  {
+   "no": "1157",
+   "uraian": "1.2.3.2.3 Penggalian 1 m3 tanah berbatu sedalam > 2 m s.d. 3 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.2.b.3 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 206387.2,
+   "detail": []
+  },
+  {
+   "no": "1158",
+   "uraian": "1.2.3.2.2 Penggalian 1 m3 tanah berbatu sedalam > 1 m s.d. 2 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.2.b.2 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 170761.16,
+   "detail": []
+  },
+  {
+   "no": "1159",
+   "uraian": "1.2.3.2.1 Penggalian 1 m3 tanah berbatu sedalam > 0 s.d. 1 m dengan cara semi mekanis ( Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.2.b.1 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 141062.67,
+   "detail": []
+  },
+  {
+   "no": "1160",
+   "uraian": "1.2.2.2.4 Penggalian 1 m3 pasir sedalam > 3 m untuk setiap tambah dalam 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.5.b.4 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 67681.86,
+   "detail": []
+  },
+  {
+   "no": "1161",
+   "uraian": "1.2.2.2.3 Penggalian 1 m3 pasir sedalam > 2 m s.d. 3 m cara semi mekanis ( Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.5.b.3 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 206927.88,
+   "detail": []
+  },
+  {
+   "no": "1162",
+   "uraian": "1.2.2.2.2 Penggalian 1 m3 pasir sedalam > 1 m s.d. 2 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.5.b.2 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 141546.04,
+   "detail": []
+  },
+  {
+   "no": "1163",
+   "uraian": "1.2.2.2.1 Penggalian 1 m3 pasir sedalam > 0 s.d. 1 m cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.5.b.1 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 119864.19,
+   "detail": []
+  },
+  {
+   "no": "1164",
+   "uraian": "1.2.1.2.4 Penggalian 1 m3 tanah biasa > 3 m untuk setiap penambahan kedalaman 1 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.b.4)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 24194.76,
+   "detail": []
+  },
+  {
+   "no": "1165",
+   "uraian": "1.2.1.2.3 Penggalian 1 m3 tanah biasa sedalam > 2 m s.d 3 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.b.3)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 107789.19,
+   "detail": []
+  },
+  {
+   "no": "1166",
+   "uraian": "1.2.1.2.2 Penggalian 1 m3 tanah biasa sedalam > 1 m s.d 2 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.b.2)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 87435.36,
+   "detail": []
+  },
+  {
+   "no": "1167",
+   "uraian": "1.2.1.2.1 Penggalian 1 m3 tanah biasa sedalam > 0 s.d. 1 m dengan cara semi mekanis (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.b.1)",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 70419.17,
+   "detail": []
+  },
+  {
+   "no": "1168",
+   "uraian": "1.2.1.1.8 Penggalian 1 m3 tanah biasa sedalam > 3 m, setiap tambah kedalaman 1 m cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.a.8 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 22159.26,
+   "detail": []
+  },
+  {
+   "no": "1169",
+   "uraian": "1.2.1.1.7 Penggalian 1 m3 tanah biasa sedalam > 2 m s.d. 3 m untuk volume > 200 m3 cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.a.7 (a))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 224547.11,
+   "detail": []
+  },
+  {
+   "no": "1170",
+   "uraian": "1.2.1.1.6 Penggalian 1 m3 tanah biasa sedalam > 2 m s.d. 3 m untuk volume s.d 200 m3 cara manual (Permen PUPR Nomor 8 Tahun 2023 Lampiran B U.3.4.1.a.6 (c))",
+   "satuan": "M3",
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 298114.22,
+   "detail": []
+  },
+  {
+   "no": "1171",
+   "uraian": "B.00038 1 m Plesteran + Acian Openingan Kusen",
+   "satuan": "M",
+   "kategori": "Arsitektur",
+   "harga": 89175.6,
+   "detail": []
+  },
+  {
+   "no": "1172",
+   "uraian": "D.5.4.1.7 Pemasangan 1 Unit Photo Electric Smoke Detector",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1089280.0,
+   "detail": []
+  },
+  {
+   "no": "1173",
+   "uraian": "D.5.4.1.9 Pemasangan 1 Unit RoR Detecttor",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 456609.8,
+   "detail": []
+  },
+  {
+   "no": "1174",
+   "uraian": "B.00037 1 m Besi Siku Groove",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 31052.3,
+   "detail": []
+  },
+  {
+   "no": "1175",
+   "uraian": "B.00036 1 m2 Spandek Bending",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 264873.75,
+   "detail": []
+  },
+  {
+   "no": "1176",
+   "uraian": "2.2.1.10.2 Pembuatan 1 m' balok praktis beton bertulang (10x15)",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 211522.98,
+   "detail": []
+  },
+  {
+   "no": "1177",
+   "uraian": "2.2.1.10.1 Pembuatan 1 m' kolom praktis beton bertulang (11x11)",
+   "satuan": "M",
+   "kategori": "Struktur",
+   "harga": 142080.74,
+   "detail": []
+  },
+  {
+   "no": "1178",
+   "uraian": "B.00033 1 m2 Bekisting Batako",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 323991.8,
+   "detail": []
+  },
+  {
+   "no": "1179",
+   "uraian": "B.00032 1 m3 beton mutu f'c = 31,2 MPa (K350), slump (12 +/- 2)",
+   "satuan": "M3",
+   "kategori": "Struktur",
+   "harga": 2004766.25,
+   "detail": []
+  },
+  {
+   "no": "1180",
+   "uraian": "B.00031 1 m3 beton mutu f'c = 26,4 MPa (K300), slump (12 +/- 2)",
+   "satuan": "M3",
+   "kategori": "Struktur",
+   "harga": 1816574.5,
+   "detail": []
+  },
+  {
+   "no": "1181",
+   "uraian": "5.4.1.31 Pemasangan 1 Unit Terminal Box Fire Alarm (Tanpa Modul)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 414525.34,
+   "detail": []
+  },
+  {
+   "no": "1182",
+   "uraian": "D. 5.2.1 Pemasangan 1 Unit Penangkal Peitr EF Radius 150 meter",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 11537801.65,
+   "detail": []
+  },
+  {
+   "no": "1183",
+   "uraian": "B.00029 1 Buah Curtain Wall 2",
+   "satuan": "Buah",
+   "kategori": "Arsitektur",
+   "harga": 94377723.9,
+   "detail": []
+  },
+  {
+   "no": "1184",
+   "uraian": "B.00030 1 Unit Hybrid Inverter 3 Phase / 30kW",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 62565750.0,
+   "detail": []
+  },
+  {
+   "no": "1185",
+   "uraian": "B.00028 1 Buah Curtain Wall 1",
+   "satuan": "Buah",
+   "kategori": "Arsitektur",
+   "harga": 193198901.75,
+   "detail": []
+  },
+  {
+   "no": "1186",
+   "uraian": "B.00026 1 m2 Aluminium Composit Panel (ACP) Eksterior Cutting",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 2004394.8,
+   "detail": []
+  },
+  {
+   "no": "1187",
+   "uraian": "B.00027 Pekerjaan Pengadaan dan Pemasangan Genset",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 486415500.0,
+   "detail": []
+  },
+  {
+   "no": "1188",
+   "uraian": "B.00025 1 m2 Aluminium Composit Panel (ACP) Eksterior",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 1805444.8,
+   "detail": []
+  },
+  {
+   "no": "1189",
+   "uraian": "B.00024 1 m2 Pasang Dinding Bata Tahan Api",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 432895.65,
+   "detail": []
+  },
+  {
+   "no": "1190",
+   "uraian": "B.00023 1 m2 Waterproofing Coating",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 102881.3,
+   "detail": []
+  },
+  {
+   "no": "1191",
+   "uraian": "B.00022 Testing Commisioning Pekerjaan Elektrikal",
+   "satuan": "Ls",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2875000.0,
+   "detail": []
+  },
+  {
+   "no": "1192",
+   "uraian": "D.5.4.4.7 Pemasangan 1 titik Instalasi Outlet Telepon (ITC 4 x 0.6 mm)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 667140.54,
+   "detail": []
+  },
+  {
+   "no": "1193",
+   "uraian": "D.5.4.4.2 Pemasangan 1 Unit MDF 100 Pair",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 309703.05,
+   "detail": []
+  },
+  {
+   "no": "1194",
+   "uraian": "5.4.4.2 Pemasangan 1 Unit MDF 2 x 10 Pair",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 294551.59,
+   "detail": []
+  },
+  {
+   "no": "1195",
+   "uraian": "B.00021 1 Unit Railing Signage Tipe 3",
+   "satuan": "Unit",
+   "kategori": "Arsitektur",
+   "harga": 7177382.3,
+   "detail": []
+  },
+  {
+   "no": "1196",
+   "uraian": "B.00020 1 Unit Railing Signage Tipe 2",
+   "satuan": "Unit",
+   "kategori": "Arsitektur",
+   "harga": 11277138.05,
+   "detail": []
+  },
+  {
+   "no": "1197",
+   "uraian": "B.00019 1 Unit Railing Signage Tipe 1",
+   "satuan": "Unit",
+   "kategori": "Arsitektur",
+   "harga": 17183888.8,
+   "detail": []
+  },
+  {
+   "no": "1198",
+   "uraian": "D.5.4.1.1 Pemasangan 1 Unit Fire Alarm Control Panel Semiadresseble",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 22876414.1,
+   "detail": []
+  },
+  {
+   "no": "1199",
+   "uraian": "5.4.1.41 Pemasangan 1 Unit UPS 2 KVA (Inverter, Rectifier, Battery VRLA rechargeable 4 H)",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 10464507.8,
+   "detail": []
+  },
+  {
+   "no": "1200",
+   "uraian": "B.00018 1 m Nok Spandek",
+   "satuan": "M",
+   "kategori": "Arsitektur",
+   "harga": 95657.0,
    "detail": []
   },
   {
@@ -9591,803 +10375,803 @@
    "detail": []
   },
   {
-   "no": "1601",
-   "uraian": "D.3.8.21 Pengecatan 1 m2 Cat Pelapis Anti Bocor",
+   "no": "1501",
+   "uraian": "6.5.7.9 Pemasangan 1 buah flexible joint 10 K, DN 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1523495.01,
+   "detail": []
+  },
+  {
+   "no": "1502",
+   "uraian": "6.5.7.8 Pemasangan 1 buah flexible joint 10 K, DN 3\" (80 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1186778.54,
+   "detail": []
+  },
+  {
+   "no": "1503",
+   "uraian": "6.5.7.7 Pemasangan 1 buah flexible joint 10 K, DN 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 953584.01,
+   "detail": []
+  },
+  {
+   "no": "1504",
+   "uraian": "6.5.7.6 Pemasangan 1 buah flexible joint 10 K, DN 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 680556.48,
+   "detail": []
+  },
+  {
+   "no": "1505",
+   "uraian": "6.5.7.5 Pemasangan 1 buah flexible joint 10 K, DN 1-1/2\" (40 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 616760.38,
+   "detail": []
+  },
+  {
+   "no": "1506",
+   "uraian": "6.5.7.4 Pemasangan 1 buah flexible joint 10 K, DN 1-1/4\" (32 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 561785.49,
+   "detail": []
+  },
+  {
+   "no": "1507",
+   "uraian": "6.5.7.3 Pemasangan 1 buah flexible joint 10 K, DN 1\" (25 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 457430.08,
+   "detail": []
+  },
+  {
+   "no": "1508",
+   "uraian": "6.5.7.2 Pemasangan 1 buah flexible joint 10 K, DN 3/4\" (20 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 391168.23,
+   "detail": []
+  },
+  {
+   "no": "1509",
+   "uraian": "6.5.7.1 Pemasangan 1 buah flexible joint 10 K, DN 1/2\" (15 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 364317.8,
+   "detail": []
+  },
+  {
+   "no": "1510",
+   "uraian": "6.5.4.14 Pemasangan 1 buah strainer 10 K, Dia. 12\" (300 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 38175913.39,
+   "detail": []
+  },
+  {
+   "no": "1511",
+   "uraian": "6.5.4.13 Pemasangan 1 buah strainer 10 K, Dia. 10\" (250 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 25930306.83,
+   "detail": []
+  },
+  {
+   "no": "1512",
+   "uraian": "6.5.4.12 Pemasangan 1 buah strainer 10 K, Dia. 8\" (200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 16517766.17,
+   "detail": []
+  },
+  {
+   "no": "1513",
+   "uraian": "6.5.4.11 Pemasangan 1 buah strainer 10 K, Dia. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 11131561.84,
+   "detail": []
+  },
+  {
+   "no": "1514",
+   "uraian": "6.5.4.10 Pemasangan 1 buah strainer 10 K, Dia. 5\" (125 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 7184770.39,
+   "detail": []
+  },
+  {
+   "no": "1515",
+   "uraian": "6.5.4.9 Pemasangan 1 buah strainer 10 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 5064103.51,
+   "detail": []
+  },
+  {
+   "no": "1516",
+   "uraian": "6.5.4.8 Pemasangan 1 buah strainer 10 K, Dia. 3\" (80 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 9138085.54,
+   "detail": []
+  },
+  {
+   "no": "1517",
+   "uraian": "6.5.4.7 Pemasangan 1 buah strainer 10 K, Dia. 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 6400432.51,
+   "detail": []
+  },
+  {
+   "no": "1518",
+   "uraian": "6.5.4.6 Pemasangan 1 buah strainer 10 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 2514070.48,
+   "detail": []
+  },
+  {
+   "no": "1519",
+   "uraian": "6.5.4.5 Pemasangan 1 buah strainer 10 K, Dia. 1-1/2\" (40 mm)",
+   "satuan": "Unit",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1782544.13,
+   "detail": []
+  },
+  {
+   "no": "1520",
+   "uraian": "6.5.4.4 Pemasangan 1 buah strainer 10 K, Dia. 1-1/4\" (32 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1293789.24,
+   "detail": []
+  },
+  {
+   "no": "1521",
+   "uraian": "6.5.4.3 Pemasangan 1 buah strainer 10 K, Dia. 1\" (25 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 949532.33,
+   "detail": []
+  },
+  {
+   "no": "1522",
+   "uraian": "6.5.4.2 Pemasangan 1 buah strainer 10 K, Dia. 3/4\" (20 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 687275.98,
+   "detail": []
+  },
+  {
+   "no": "1523",
+   "uraian": "6.5.4.1 Pemasangan 1 buah strainer 10 K, Dia. 1/2\" (15 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 631859.55,
+   "detail": []
+  },
+  {
+   "no": "1524",
+   "uraian": "B.00010 - Penyambungan daya listrik",
+   "satuan": "Va",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 969.0,
+   "detail": []
+  },
+  {
+   "no": "1525",
+   "uraian": "6.5.3.14 Pemasangan 1 buah check valve 10 K, Dia. 12\" (300 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 29365130.89,
+   "detail": []
+  },
+  {
+   "no": "1526",
+   "uraian": "6.5.3.13 Pemasangan 1 buah check valve 10 K, Dia. 10\" (250 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 26851226.83,
+   "detail": []
+  },
+  {
+   "no": "1527",
+   "uraian": "6.5.3.12 Pemasangan 1 buah check valve 10 K, Dia. 8\" (200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 23095766.17,
+   "detail": []
+  },
+  {
+   "no": "1528",
+   "uraian": "6.5.3.11 Pemasangan 1 buah check valve 10 K, Dia. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 14182856.84,
+   "detail": []
+  },
+  {
+   "no": "1529",
+   "uraian": "6.5.3.10 Pemasangan 1 buah check valve 10 K, Dia. 5\" (125 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 8177450.39,
+   "detail": []
+  },
+  {
+   "no": "1530",
+   "uraian": "6.5.3.9 Pemasangan 1 buah check valve 10 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 6451015.01,
+   "detail": []
+  },
+  {
+   "no": "1531",
+   "uraian": "6.5.3.8 Pemasangan 1 buah check valve 10 K, Dia. 3\" (80 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 4474283.54,
+   "detail": []
+  },
+  {
+   "no": "1532",
+   "uraian": "6.5.3.7 Pemasangan 1 buah check valve 10 K, Dia. 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1687029.51,
+   "detail": []
+  },
+  {
+   "no": "1533",
+   "uraian": "6.5.3.6 Pemasangan 1 buah check valve 10 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 691136.48,
+   "detail": []
+  },
+  {
+   "no": "1534",
+   "uraian": "6.5.3.5 Pemasangan 1 buah check valve 10 K, Dia. 1-1/2\" (40 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 433065.13,
+   "detail": []
+  },
+  {
+   "no": "1535",
+   "uraian": "6.5.3.4 Pemasangan 1 buah check valve 10 K, Dia. 1-1/4\" (32 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 329554.49,
+   "detail": []
+  },
+  {
+   "no": "1536",
+   "uraian": "6.5.3.3 Pemasangan 1 buah check valve 10 K, Dia. 1\" (25 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 179572.83,
+   "detail": []
+  },
+  {
+   "no": "1537",
+   "uraian": "6.5.3.2 Pemasangan 1 buah check valve 10 K, Dia. 3/4\" (20 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 164491.73,
+   "detail": []
+  },
+  {
+   "no": "1538",
+   "uraian": "AHSP - Pemasangan Kabel NYY 4 x 4mm + NYA 4 Ke Sub - Penerangan dan StopKontak",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 104525.8,
+   "detail": []
+  },
+  {
+   "no": "1539",
+   "uraian": "AHSP - Pemasangan Kabel NYY 4 x 10mm + NYA 10 Ke Panel Control Pompa Booster dan Lift",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 212899.5,
+   "detail": []
+  },
+  {
+   "no": "1540",
+   "uraian": "6.5.3.1 Pemasangan 1 buah check valve 10 K, Dia. 1/2\" (15 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 168587.8,
+   "detail": []
+  },
+  {
+   "no": "1541",
+   "uraian": "AHSP - Pemasangan Kabel NYY 4 x 16mm + NYA 16 Ke Sub - Tata Udara",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 308357.55,
+   "detail": []
+  },
+  {
+   "no": "1542",
+   "uraian": "AHSP - Pemasangan Kabel NYY 4 x 6 mm + NYA 6 Ke Sub - Stopkontak Dan Penerangan",
+   "satuan": "M",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 134863.95,
+   "detail": []
+  },
+  {
+   "no": "1543",
+   "uraian": "6.5.1.14 Pemasangan 1 buah gate valve 10 K, Dia. 12\" (300 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 15392860.89,
+   "detail": []
+  },
+  {
+   "no": "1544",
+   "uraian": "6.5.1.13 Pemasangan 1 buah gate valve 10 K, Dia. 10\" (250 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 7715226.83,
+   "detail": []
+  },
+  {
+   "no": "1545",
+   "uraian": "6.5.1.12 Pemasangan 1 buah gate valve 10 K, Dia. 8\" (200 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 6417546.17,
+   "detail": []
+  },
+  {
+   "no": "1546",
+   "uraian": "6.5.1.11 Pemasangan 1 buah gate valve 10 K, Dia. 6\" (150 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 4689606.84,
+   "detail": []
+  },
+  {
+   "no": "1547",
+   "uraian": "6.5.1.10 Pemasangan 1 buah gate valve 10 K, Dia. 5\" (125 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 3490625.39,
+   "detail": []
+  },
+  {
+   "no": "1548",
+   "uraian": "6.5.1.9 Pemasangan 1 buah gate valve 10 K, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 5195364.51,
+   "detail": []
+  },
+  {
+   "no": "1549",
+   "uraian": "6.5.1.8 Pemasangan 1 buah gate valve 10 K, Dia. 3\" (80 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 2863421.04,
+   "detail": []
+  },
+  {
+   "no": "1550",
+   "uraian": "6.5.1.7 Pemasangan 1 buah gate valve 10 K, Dia. 2-1/2\" (65 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1814002.51,
+   "detail": []
+  },
+  {
+   "no": "1551",
+   "uraian": "6.5.1.6 Pemasangan 1 buah gate valve 10 K, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 906968.48,
+   "detail": []
+  },
+  {
+   "no": "1552",
+   "uraian": "6.5.1.5 Pemasangan 1 buah gate valve 10 K, Dia. 1-1/2\" (40 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 662645.44,
+   "detail": []
+  },
+  {
+   "no": "1553",
+   "uraian": "6.5.1.4 Pemasangan 1 buah gate valve 10 K, Dia. 1-1/4\" (32 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 508224.24,
+   "detail": []
+  },
+  {
+   "no": "1554",
+   "uraian": "6.5.1.3 Pemasangan 1 buah gate valve 10 K, Dia. 1\" (25 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 356920.08,
+   "detail": []
+  },
+  {
+   "no": "1555",
+   "uraian": "6.5.1.2 Pemasangan 1 buah gate valve 10 K, Dia. 3/4\" (20 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 215672.48,
+   "detail": []
+  },
+  {
+   "no": "1556",
+   "uraian": "6.5.12.4 Pemasangan 1 buah clean out, Dia. 4\" (100 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 246726.98,
+   "detail": []
+  },
+  {
+   "no": "1557",
+   "uraian": "6.5.12.3 Pemasangan 1 buah clean out, Dia. 3\" (80 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 176392.07,
+   "detail": []
+  },
+  {
+   "no": "1558",
+   "uraian": "6.5.12.1 Pemasangan 1 buah clean out, Dia. 2\" (50 mm)",
+   "satuan": "Buah",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 88638.09,
+   "detail": []
+  },
+  {
+   "no": "1559",
+   "uraian": "5.3.1.38 Pemasangan 1 titik Instalasi Lampu PJU Tiang 9 m (dengan kabel NYM)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 473118.49,
+   "detail": []
+  },
+  {
+   "no": "1560",
+   "uraian": "5.3.1.37 Pemasangan 1 titik Instalasi Lampu PJU Tiang 7 m (dengan kabel NYM)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 409868.49,
+   "detail": []
+  },
+  {
+   "no": "1561",
+   "uraian": "5.3.1.36 Pemasangan 1 titik Instalasi Lampu PJU (dengan kabel NYY)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1254773.49,
+   "detail": []
+  },
+  {
+   "no": "1562",
+   "uraian": "5.3.1.35 Pemasangan 1 titik Instalasi Lampu PJU (dengan kabel NYFGBY)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1849208.49,
+   "detail": []
+  },
+  {
+   "no": "1563",
+   "uraian": "5.3.1.34 Pemasangan 1 titik Instalasi Lampu Luar/Taman (dengan kabel NYM)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 251743.49,
+   "detail": []
+  },
+  {
+   "no": "1564",
+   "uraian": "5.3.1.33 Pemasangan 1 titik Instalasi Lampu Luar/Taman (dengan kabel NYY)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 853452.24,
+   "detail": []
+  },
+  {
+   "no": "1565",
+   "uraian": "5.3.1.32 Pemasangan 1 titik Instalasi Lampu Luar/Taman (dengan kabel NYFGBY)",
+   "satuan": "Titik",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 1006718.49,
+   "detail": []
+  },
+  {
+   "no": "1566",
+   "uraian": "5.3.1.12 Pemasangan 1 Unit Lampu Eksit LED 3 Watt c/w Battery",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 201139.73,
+   "detail": []
+  },
+  {
+   "no": "1567",
+   "uraian": "5.3.1.11 Pemasangan 1 Unit Lampu High Bay 100 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 2208666.33,
+   "detail": []
+  },
+  {
+   "no": "1568",
+   "uraian": "5.3.1.10 Pemasangan 1 Unit Lampu Sorot RGB 30 Watt untuk Outdoor",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 388794.09,
+   "detail": []
+  },
+  {
+   "no": "1569",
+   "uraian": "5.3.1.9 Pemasangan 1 Unit Lampu Sorot LED 100 Watt",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 773986.59,
+   "detail": []
+  },
+  {
+   "no": "1570",
+   "uraian": "5.3.1.7 Pemasangan 1 Unit Fitting E27 + 19 Watt LED c/w Nicad Battery",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 318969.84,
+   "detail": []
+  },
+  {
+   "no": "1571",
+   "uraian": "5.3.1.5 Pemasangan 1 Unit Fitting E27 + 10 Watt LED c/w Nicad Battery",
+   "satuan": "Unit",
+   "kategori": "Mekanikal Elektrikal",
+   "harga": 286459.34,
+   "detail": []
+  },
+  {
+   "no": "1572",
+   "uraian": "1.1.2.4 Pembuatan 1 m2 direksi keet (Kantor), los kerja dan gudang",
    "satuan": "M2",
-   "kategori": "Arsitektur",
-   "harga": 182141.6,
+   "kategori": "Persiapan Lapangan / Site work",
+   "harga": 4428741.4,
    "detail": []
   },
   {
-   "no": "1602",
-   "uraian": "6.2.1.5 Pemasangan 1 Set Sewage Treatment Plant (STP) Precast Kap. 30 m3",
-   "satuan": "Set",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 338964180.88,
-   "detail": []
-  },
-  {
-   "no": "1603",
-   "uraian": "6.2.1.4 Pemasangan 1 Set Sewage Treatment Plant (STP) Fiberglass Kap. 30 m3",
-   "satuan": "Set",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 288326137.78,
-   "detail": []
-  },
-  {
-   "no": "1604",
-   "uraian": "6.2.1.3 Pemasangan 1 Set Sewage Treatment Plant (STP) Fiberglass Kap. 10 m3",
-   "satuan": "Set",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 96883565.92,
-   "detail": []
-  },
-  {
-   "no": "1605",
-   "uraian": "6.2.1.2 Pemasangan 1 Set Sewage Treatment Plant (STP) Fiberglass Kap. 5 m3",
-   "satuan": "Set",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 58855134.67,
-   "detail": []
-  },
-  {
-   "no": "1606",
-   "uraian": "6.2.1.1 Pemasangan 1 Set Sewage Treatment Plant (STP) Fiberglass Kap. 2 m3",
-   "satuan": "Set",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 34169672.84,
-   "detail": []
-  },
-  {
-   "no": "1607",
-   "uraian": "AHSP - Pekerjaan Septic Tank Biofil 6000 L",
-   "satuan": "Unit",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 31066233.01,
-   "detail": []
-  },
-  {
-   "no": "1608",
-   "uraian": "AHSP - Pekerjaan Septic Tank Biofil 3000 L",
-   "satuan": "Unit",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 14972885.0,
-   "detail": []
-  },
-  {
-   "no": "1609",
-   "uraian": "AHSP-Pekerjaan Septic Tank Biofil 2000L",
-   "satuan": "Unit",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 14863606.38,
-   "detail": []
-  },
-  {
-   "no": "1610",
-   "uraian": "5.3.1.8 Pemasangan 1 Unit RM TKI 2 x 16 Watt LED",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 260902.59,
-   "detail": []
-  },
-  {
-   "no": "1611",
-   "uraian": "AHSP - Pekerjaan Septic Tank Biofil 1000 L",
-   "satuan": "Unit",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 10068821.33,
-   "detail": []
-  },
-  {
-   "no": "1612",
-   "uraian": "5.4.1.26 Pemasangan 1 buah Sirine Module",
-   "satuan": "Buah",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 750854.48,
-   "detail": []
-  },
-  {
-   "no": "1613",
-   "uraian": "5.4.1.28 Pemasangan 1 buah Relay Module",
-   "satuan": "Buah",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 74711.98,
-   "detail": []
-  },
-  {
-   "no": "1614",
-   "uraian": "5.4.1.36 Pemasangan 1 Unit Power Surge Arrester",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1558960.03,
-   "detail": []
-  },
-  {
-   "no": "1615",
-   "uraian": "5.4.5.10 Pemasangan 1 Unit Wifi Access Point (Wifi 6 Radius 50 M)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 2927781.45,
-   "detail": []
-  },
-  {
-   "no": "1616",
-   "uraian": "5.4.1.6 Pemasangan 1 Unit Terminal Box Fire Alarm (Lengkap Dengan Modul)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1139674.92,
-   "detail": []
-  },
-  {
-   "no": "1617",
-   "uraian": "5.4.1.42 Pemasangan 1 buah End of Line Resistor",
-   "satuan": "Buah",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 327759.36,
-   "detail": []
-  },
-  {
-   "no": "1618",
-   "uraian": "5.6.3.3 Pemasangan 1 Unit Fire Extinguisher 25 Kg",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 29416243.29,
-   "detail": []
-  },
-  {
-   "no": "1619",
-   "uraian": "5.6.3.2 Pemasangan 1 Unit Fire Extinguisher 5 Kg",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 8175628.29,
-   "detail": []
-  },
-  {
-   "no": "1620",
-   "uraian": "5.6.3.1 Pemasangan 1 Unit Fire Extinguisher 3 Kg",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1242163.29,
-   "detail": []
-  },
-  {
-   "no": "1621",
-   "uraian": "5.6.2.6 Pemasangan 1 Unit Siamesse Connection",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 11889153.5,
-   "detail": []
-  },
-  {
-   "no": "1622",
-   "uraian": "AHSP - Pembuatan Dudukan Tangki Air Tinggi 4 Meter",
-   "satuan": "Buah",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 23497047.31,
-   "detail": []
-  },
-  {
-   "no": "1623",
-   "uraian": "5.6.2.5 Pemasangan 1 Unit Outdoor Hydrant Box (OHB)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 9389778.48,
-   "detail": []
-  },
-  {
-   "no": "1624",
-   "uraian": "5.6.2.4 Pemasangan 1 Unit Indoor Hydrant Box (IHB)",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 8499174.79,
-   "detail": []
-  },
-  {
-   "no": "1625",
-   "uraian": "5.6.2.3 Pemasangan 1 Unit Hydrant Pillar",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 10675733.79,
-   "detail": []
-  },
-  {
-   "no": "1626",
-   "uraian": "2.3.1.1 1 kg Pabrikasi dan Ereksi Baja Profil",
-   "satuan": "Kg",
+   "no": "1573",
+   "uraian": "AHSP - Waterproofing Membran",
+   "satuan": "M2",
    "kategori": "Struktur",
-   "harga": 39071.91,
+   "harga": 338539.3,
    "detail": []
   },
   {
-   "no": "1627",
-   "uraian": "5.6.2.2 Pemasangan 1 Unit Sprinkler Head Upright",
+   "no": "1574",
+   "uraian": "D.1.3.1.2 1 m3 Urukan dengan Pasir Uruk untuk volume s.d 200 m3 tanpa pemadatan secara manual",
+   "satuan": "M3",
+   "kategori": "Struktur",
+   "harga": 477998.65,
+   "detail": []
+  },
+  {
+   "no": "1575",
+   "uraian": "2.2.1.3.1 Pemasangan 1 m2 bekisting untuk fondasi telapak (3 kali pakai)",
+   "satuan": "M2",
+   "kategori": "Struktur",
+   "harga": 305507.18,
+   "detail": []
+  },
+  {
+   "no": "1576",
+   "uraian": "AHSP-Pekerjaan Box Panel Lt.1",
    "satuan": "Unit",
    "kategori": "Mekanikal Elektrikal",
-   "harga": 149221.8,
+   "harga": 2440166.57,
    "detail": []
   },
   {
-   "no": "1628",
-   "uraian": "5.6.2.1 Pemasangan 1 Unit Sprinkler Head Pendant",
+   "no": "1577",
+   "uraian": "AHSP - Pekerjaan Box Panel Lantai 2",
    "satuan": "Unit",
    "kategori": "Mekanikal Elektrikal",
-   "harga": 160480.3,
+   "harga": 2212989.0,
    "detail": []
   },
   {
-   "no": "1629",
-   "uraian": "6.5.2.3 Pemasangan 1 buah ball valve, Dia. 1\" (25 mm)",
+   "no": "1578",
+   "uraian": "AHSP-Pembuatan Dudukan Tangki Air Tinggi 8 Meter",
    "satuan": "Buah",
    "kategori": "Perpipaan / Plumbing",
-   "harga": 126805.08,
+   "harga": 33124568.48,
    "detail": []
   },
   {
-   "no": "1630",
-   "uraian": "5.5.1.7 Pemasangan 1 Unit AC Cassete Kap : 35.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 33273569.45,
-   "detail": []
-  },
-  {
-   "no": "1631",
-   "uraian": "5.5.1.6 Pemasangan 1 Unit AC Wall Mounted Kap : 24.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 19530799.12,
-   "detail": []
-  },
-  {
-   "no": "1632",
-   "uraian": "5.5.1.5 Pemasangan 1 Unit AC Wall Mounted Kap : 12.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 11226078.99,
-   "detail": []
-  },
-  {
-   "no": "1633",
-   "uraian": "5.5.1.4 Pemasangan 1 Unit AC Wall Mounted Kap : 9.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 9632178.99,
-   "detail": []
-  },
-  {
-   "no": "1634",
-   "uraian": "5.5.1.3 Pemasangan 1 Unit AC Wall Mounted Kap : 7.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 8823843.99,
-   "detail": []
-  },
-  {
-   "no": "1635",
-   "uraian": "5.5.1.1 Pemasangan 1 Unit AC Wall Mounted Kap : 5.000 BTUH",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 8082972.13,
-   "detail": []
-  },
-  {
-   "no": "1636",
-   "uraian": "5.3.1.50 Pemasangan 1 Unit Downlight 5 Inch 12 Watt LED",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 162286.94,
-   "detail": []
-  },
-  {
-   "no": "1637",
-   "uraian": "AHSP - Box Panel",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 2056658.0,
-   "detail": []
-  },
-  {
-   "no": "1638",
-   "uraian": "6.1.2.9 Pemasangan 1 Unit Pompa Jet 30 lpm",
-   "satuan": "Unit",
+   "no": "1579",
+   "uraian": "AHSP - Urukan Pasir",
+   "satuan": "M3",
    "kategori": "Perpipaan / Plumbing",
-   "harga": 7458765.43,
+   "harga": 477998.65,
    "detail": []
   },
   {
-   "no": "1639",
-   "uraian": "3.8.18 Pengecatan 1 m2 Permukaan Baja Galvanis secara Manual 4 Lapis",
+   "no": "1580",
+   "uraian": "AHSP - Galian Tanah s.d 1 m",
+   "satuan": "M3",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 159805.15,
+   "detail": []
+  },
+  {
+   "no": "1581",
+   "uraian": "AHSP - Penulangan besi beton polos",
+   "satuan": "Kg",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 15803.3,
+   "detail": []
+  },
+  {
+   "no": "1582",
+   "uraian": "AHSP - Bekisting Plat",
+   "satuan": "M2",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 399815.9,
+   "detail": []
+  },
+  {
+   "no": "1583",
+   "uraian": "DB.00001 Beton Lantai Kerja",
+   "satuan": "M3",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1333181.2,
+   "detail": []
+  },
+  {
+   "no": "1584",
+   "uraian": "AHSP - Pembuatan beton mutu f'c = 17 Mpa",
+   "satuan": "M3",
+   "kategori": "Perpipaan / Plumbing",
+   "harga": 1581876.75,
+   "detail": []
+  },
+  {
+   "no": "1585",
+   "uraian": "DB.00001 Beton Lantai Kerja",
+   "satuan": "M3",
+   "kategori": "Arsitektur",
+   "harga": 1333181.2,
+   "detail": []
+  },
+  {
+   "no": "1586",
+   "uraian": "3.4.4 Pelapisan 1 m2 Waterproofing Acrylic Base",
    "satuan": "M2",
    "kategori": "Arsitektur",
-   "harga": 173258.49,
+   "harga": 91375.64,
    "detail": []
   },
   {
-   "no": "1640",
-   "uraian": "5.5.1.8 Pemasangan 1 Titik Kabel Power AC NYM 3 x 2,5 mm2",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 840713.61,
-   "detail": []
-  },
-  {
-   "no": "1641",
-   "uraian": "5.5.1.9 Pemasangan 1 Titik Kabel Kontrol AC NYM 3 x 2,5 mm2",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 344304.61,
-   "detail": []
-  },
-  {
-   "no": "1642",
-   "uraian": "3.10.2.5 Pemasangan 1 m2 Dinding Homogenous Tile Unpolish 40 cm x 40 cm (1SP : 2PP)(belum termasuk bahan homogenous tile unpolished 40 cm x 40 cm)",
+   "no": "1587",
+   "uraian": "3.4.2 Pelapisan 1 m2 Waterproofing Cristalin",
    "satuan": "M2",
    "kategori": "Arsitektur",
-   "harga": 405692.17,
+   "harga": 163460.86,
    "detail": []
   },
   {
-   "no": "1643",
-   "uraian": "5.4.5.7 Pemasangan 1 titik Instalasi Outlet Data",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1053345.04,
-   "detail": []
-  },
-  {
-   "no": "1644",
-   "uraian": "5.4.5.6 Pemasangan 1 Unit Outlet Data",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 163068.62,
-   "detail": []
-  },
-  {
-   "no": "1645",
-   "uraian": "5.4.4.5 Pemasangan 1 Unit Terminal Box Telepon",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 539501.59,
-   "detail": []
-  },
-  {
-   "no": "1646",
-   "uraian": "5.4.4.6 Pemasangan 1 Unit Outlet Telepon",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 180636.34,
-   "detail": []
-  },
-  {
-   "no": "1647",
-   "uraian": "5.4.4.7 Pemasangan 1 titik Instalasi Outlet Telepon",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 705665.54,
-   "detail": []
-  },
-  {
-   "no": "1648",
-   "uraian": "5.4.3.19 Pemasangan 1 titik Instalasi Ceiling Speaker",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 418252.22,
-   "detail": []
-  },
-  {
-   "no": "1649",
-   "uraian": "5.4.3.18 Pemasangan 1 titik Instalasi Horn Speaker",
-   "satuan": "M",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 836442.59,
-   "detail": []
-  },
-  {
-   "no": "1650",
-   "uraian": "5.4.3.16 Pemasangan 1 Unit Horn Speaker",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 492864.21,
-   "detail": []
-  },
-  {
-   "no": "1651",
-   "uraian": "5.4.3.15 Pemasangan 1 Unit Wall Speaker",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1053551.59,
-   "detail": []
-  },
-  {
-   "no": "1652",
-   "uraian": "5.4.3.14 Pemasangan 1 Unit Ceiling Speaker",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 361850.46,
-   "detail": []
-  },
-  {
-   "no": "1653",
-   "uraian": "5.4.1.25 Pemasangan 1 titik Instalasi Flow & Temper Switch",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 589398.44,
-   "detail": []
-  },
-  {
-   "no": "1654",
-   "uraian": "5.4.1.24 Pemasangan 1 titik Instalasi Intercom Jack",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 419522.74,
-   "detail": []
-  },
-  {
-   "no": "1655",
-   "uraian": "5.4.1.23 Pemasangan 1 titik Instalasi Alarm Indicator Bell",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 720750.87,
-   "detail": []
-  },
-  {
-   "no": "1656",
-   "uraian": "5.4.1.22 Pemasangan 1 titik Instalasi Alarm Bell",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 405595.09,
-   "detail": []
-  },
-  {
-   "no": "1657",
-   "uraian": "5.4.1.21 Pemasangan 1 titik Instalasi Manual Push Button",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 720750.87,
-   "detail": []
-  },
-  {
-   "no": "1658",
-   "uraian": "5.4.1.20 Pemasangan 1 titik Instalasi Lamp Indicator",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 405595.09,
-   "detail": []
-  },
-  {
-   "no": "1659",
-   "uraian": "5.4.1.19 Pemasangan 1 titik Instalasi Detector Konvensional Per Titik",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 318921.66,
-   "detail": []
-  },
-  {
-   "no": "1660",
-   "uraian": "5.4.1.18 Pemasangan 1 titik Instalasi Detector Adressable Per Titik",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 431597.74,
-   "detail": []
-  },
-  {
-   "no": "1661",
-   "uraian": "3.10.2.2 Pemasangan 1 m2 Dinding Homogeneous Tile Polish 40 cm x 40 cm (1SP : 2PP) (belum termasuk bahan momogenous tile polish 40x40 cm)",
+   "no": "1588",
+   "uraian": "3.4.1 Pemasangan 1 m2 Waterproofing Membran Bakar",
    "satuan": "M2",
    "kategori": "Arsitektur",
-   "harga": 405692.17,
+   "harga": 170395.48,
    "detail": []
   },
   {
-   "no": "1662",
-   "uraian": "D.5.1.2.24c. Pemasangan MCB 1 Phase 10 A",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 196535.0,
-   "detail": []
-  },
-  {
-   "no": "1663",
-   "uraian": "5.4.2.11 Pemasangan 1 titik Instalasi Camera CCTV",
-   "satuan": "Titik",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1028800.68,
-   "detail": []
-  },
-  {
-   "no": "1664",
-   "uraian": "5.4.2.10 Pemasangan 1 Unit Outdoor Fix Dome IP Camera",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1327769.74,
-   "detail": []
-  },
-  {
-   "no": "1665",
-   "uraian": "5.4.2.9 Pemasangan 1 Unit Indoor Fix Dome IP Camera",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 879787.24,
-   "detail": []
-  },
-  {
-   "no": "1666",
-   "uraian": "5.4.2.6 Pemasangan 1 Unit LCD Monitor 32 inch",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 3061077.23,
-   "detail": []
-  },
-  {
-   "no": "1667",
-   "uraian": "5.4.2.4 Pemasangan 1 Unit Network Video Recorder (NVR) Kapasitas 32 Channel + 8 TB Hardisk",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 13735337.13,
-   "detail": []
-  },
-  {
-   "no": "1668",
-   "uraian": "5.4.1.16 Pemasangan 1 Unit Fire Fighting Telepon",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 716559.34,
-   "detail": []
-  },
-  {
-   "no": "1669",
-   "uraian": "5.4.1.13 Pemasangan 1 Unit Lamp Indicator",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 136959.34,
-   "detail": []
-  },
-  {
-   "no": "1670",
-   "uraian": "5.1.2.24 Pemasangan 1 Unit MCB Box",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 349515.48,
-   "detail": []
-  },
-  {
-   "no": "1671",
-   "uraian": "D.5.1.2.24b Pemasangan MCB 4A, 1 Phase",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 206721.7,
-   "detail": []
-  },
-  {
-   "no": "1672",
-   "uraian": "D.5.1.2.24a. Pemasangan MCB 6A, 1 Phase",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 184690.0,
-   "detail": []
-  },
-  {
-   "no": "1673",
-   "uraian": "5.4.1.15 Pemasangan 1 Unit Horn Strobe",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 293692.84,
-   "detail": []
-  },
-  {
-   "no": "1674",
-   "uraian": "5.4.1.14 Pemasangan 1 Unit Manual Break Glass",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 444871.84,
-   "detail": []
-  },
-  {
-   "no": "1675",
-   "uraian": "5.4.1.9 Pemasangan 1 Unit Fix Heat Detector Addressable",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1405734.21,
-   "detail": []
-  },
-  {
-   "no": "1676",
-   "uraian": "5.4.1.8 Pemasangan 1 Unit Rate of Rise Detector Addressable",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 989146.71,
-   "detail": []
-  },
-  {
-   "no": "1677",
-   "uraian": "5.4.1.7 Pemasangan 1 Unit Smoke Detector Addressable",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 1224609.21,
-   "detail": []
-  },
-  {
-   "no": "1678",
-   "uraian": "5.3.2.2 Pemasangan 1 Unit Sensor Gerak",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 359829.34,
-   "detail": []
-  },
-  {
-   "no": "1679",
-   "uraian": "5.3.2.1 Pemasangan 1 Unit Sensor Cahaya",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 376274.34,
-   "detail": []
-  },
-  {
-   "no": "1680",
-   "uraian": "6.4.3.20 Pemasangan 1 m pipa PPR PN 20, DN. 6\" (150 mm)",
+   "no": "1589",
+   "uraian": "3.9.4.12 Pemasangan 1 m Plint Homogenous Tile Unpolish Ukuran 10 s.d. 15 cm x 60 cm (1SP : 2PP)",
    "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 3103271.42,
+   "kategori": "Arsitektur",
+   "harga": 79251.34,
    "detail": []
   },
   {
-   "no": "1681",
-   "uraian": "6.4.3.19 Pemasangan 1 m pipa PPR PN 20, DN. 4\" (100 mm)",
+   "no": "1590",
+   "uraian": "3.9.4.11 Pemasangan 1 m Plint Homogenous Tile Unpolish Ukuran 10 s.d. 15 cm x 40 cm (1SP : 2PP) (belum termasuk bahan plint homogenous tile unpolish uk. 10 s.d. 15 cm x 40 cm)",
    "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 985167.15,
+   "kategori": "Arsitektur",
+   "harga": 36974.8,
    "detail": []
   },
   {
-   "no": "1682",
-   "uraian": "6.4.3.18 Pemasangan 1 m pipa PPR PN 20, DN. 3\" (80 mm)",
+   "no": "1591",
+   "uraian": "3.9.4.10 Pemasangan 1 m Plint Homogenous Tile Unpolish Ukuran 10 s.d. 15 cm x 30 cm (1SP : 2PP) (belum termasuk bahan plint homogenous tile unpolish uk. 10 s.d. 15 cm x 30 cm)",
    "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 669484.4,
+   "kategori": "Arsitektur",
+   "harga": 35221.08,
    "detail": []
   },
   {
-   "no": "1683",
-   "uraian": "6.4.3.17 Pemasangan 1 m pipa PPR PN 20, DN. 2-1/2\" (65 mm)",
+   "no": "1592",
+   "uraian": "3.9.4.9 Pemasangan 1 m2 Lantai Homogenous Tile Unpolish Ukuran 60 cm x 60 cm (1SP : 2PP)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 332099.86,
+   "detail": []
+  },
+  {
+   "no": "1593",
+   "uraian": "3.9.4.8 Pemasangan 1 m2 Lantai Homogenous Tile Unpolish Ukuran 40 cm x 40 cm (1SP : 2PP) (belum termasuk bahan Homogenous Tile unpolish 40x40 cm)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 136997.36,
+   "detail": []
+  },
+  {
+   "no": "1594",
+   "uraian": "3.9.4.7 Pemasangan 1 m2 Lantai Homogenous Tile Unpolish Ukuran 30 x 30 cm (1SP : 2PP) (belum termasuk bahan Homogenous Tile unpolish 30x30 cm)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 132354.82,
+   "detail": []
+  },
+  {
+   "no": "1595",
+   "uraian": "3.9.4.6 Pemasangan 1 m Plint Homogenous Tile Polish Ukuran 10 s.d. 15 cm x 60 cm (1SP : 2PP)",
    "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 479768.59,
+   "kategori": "Arsitektur",
+   "harga": 91527.59,
    "detail": []
   },
   {
-   "no": "1684",
-   "uraian": "5.1.6.2 Pemasangan 1 Unit kWh Meter Token 3 Phase",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 2158039.47,
+   "no": "1596",
+   "uraian": "3.9.4.5 Pemasangan 1 m Plint Homogenous Tile Polish Ukuran 10 s.d. 15 cm x 40 cm (1SP : 2PP)(belum termasuk bahan plint homogenous tile polish uk. 10 s.d. 15 cm x 40 cm)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 36974.8,
    "detail": []
   },
   {
-   "no": "1685",
-   "uraian": "6.4.3.16 Pemasangan 1 m pipa PPR PN 20, DN. 2\" (50 mm)",
+   "no": "1597",
+   "uraian": "3.9.4.4 Pemasangan 1 m Plint Homogenous Tile Polish Ukuran 10 s.d. 15 cm x 30 cm (1SP : 2PP) (belum termasuk bahan plint homogenous tile polish uk. 10 s.d. 15 cm x 30 cm)",
    "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 347996.01,
+   "kategori": "Arsitektur",
+   "harga": 35221.08,
    "detail": []
   },
   {
-   "no": "1686",
-   "uraian": "5.1.6.1 Pemasangan 1 Unit kWh Meter Token 1 Phase",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 857753.04,
+   "no": "1598",
+   "uraian": "3.9.4.3 Pemasangan 1 m2 Lantai Homogenous Tile Polish Ukuran 60 cm x 60 cm (1SP : 2PP)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 418647.25,
    "detail": []
   },
   {
-   "no": "1687",
-   "uraian": "6.4.3.15 Pemasangan 1 m pipa PPR PN 20, DN. 1-1/2\" (40 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 226716.5,
+   "no": "1599",
+   "uraian": "3.9.4.2 Pemasangan 1 m2 Lantai Homogenous Tile Polish Ukuran 40 cm x 40 cm (1SP : 2PP) (belum termasuk bahan homogenous tile polish uk. 40 x 40 cm)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 136997.36,
    "detail": []
   },
   {
-   "no": "1688",
-   "uraian": "6.4.3.14 Pemasangan 1 m pipa PPR PN 20, DN. 1-1/4\" (32 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 154903.92,
-   "detail": []
-  },
-  {
-   "no": "1689",
-   "uraian": "6.4.3.13 Pemasangan 1 m pipa PPR PN 20, DN. 1\" (25 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 107018.43,
-   "detail": []
-  },
-  {
-   "no": "1690",
-   "uraian": "6.4.3.12 Pemasangan 1 m pipa PPR PN 20, DN. 3/4\" (20 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 68801.99,
-   "detail": []
-  },
-  {
-   "no": "1691",
-   "uraian": "6.4.3.11 Pemasangan 1 m pipa PPR PN 20, DN. 1/2\" (15 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 45204.5,
-   "detail": []
-  },
-  {
-   "no": "1692",
-   "uraian": "6.4.3.10 Pemasangan 1 m pipa PPR PN 10, DN. 6\" (150 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 1955473.67,
-   "detail": []
-  },
-  {
-   "no": "1693",
-   "uraian": "6.4.3.9 Pemasangan 1 m pipa PPR PN 10, DN. 4\" (100 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 648550.65,
-   "detail": []
-  },
-  {
-   "no": "1694",
-   "uraian": "6.4.3.8 Pemasangan 1 m pipa PPR PN 10, DN. 3\" (80 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 446338.4,
-   "detail": []
-  },
-  {
-   "no": "1695",
-   "uraian": "6.4.3.7 Pemasangan 1 m pipa PPR PN 10, DN. 2-1/2\" (65 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 323604.34,
-   "detail": []
-  },
-  {
-   "no": "1696",
-   "uraian": "5.1.5.10 Pemasangan 1 Unit Stop Kontak 1 P, 10 A, 200 W + cover",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 72233.38,
-   "detail": []
-  },
-  {
-   "no": "1697",
-   "uraian": "6.4.3.6 Pemasangan 1 m pipa PPR PN 10, DN. 2\" (50 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 231212.7,
-   "detail": []
-  },
-  {
-   "no": "1698",
-   "uraian": "6.4.3.5 Pemasangan 1 m pipa PPR PN 10, DN. 1-1/2\" (40 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 158406.5,
-   "detail": []
-  },
-  {
-   "no": "1699",
-   "uraian": "6.4.3.4 Pemasangan 1 m pipa PPR PN 10, DN. 1-1/4\" (32 mm)",
-   "satuan": "M",
-   "kategori": "Perpipaan / Plumbing",
-   "harga": 111640.92,
-   "detail": []
-  },
-  {
-   "no": "1700",
-   "uraian": "5.1.5.8 Pemasangan 1 Unit Grid Switch 4 x 2 Gang",
-   "satuan": "Unit",
-   "kategori": "Mekanikal Elektrikal",
-   "harga": 333397.37,
+   "no": "1600",
+   "uraian": "3.9.4.1 Pemasangan 1 m2 Lantai Homogenous Tile Polish Ukuran 30 x 30 cm (1SP : 2PP) (belum termasuk bahan homogenous tile polish uk. 30 x 30 cm)",
+   "satuan": "M2",
+   "kategori": "Arsitektur",
+   "harga": 132354.81,
    "detail": []
   },
   {
